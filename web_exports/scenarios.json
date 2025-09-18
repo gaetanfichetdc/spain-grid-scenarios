@@ -1,0 +1,2970 @@
+{
+  "All cloud": {
+    "predictions": [
+      {
+        "timestamp": "2018-09-10T00:00:00Z",
+        "base_prediction": 23015.192182710238,
+        "scenario_prediction": 23006.192655308812,
+        "delta": -8.99952740142544,
+        "actual_load": 22800.0,
+        "baseline_vs_actual_mw": 215.19218271023783,
+        "scenario_vs_actual_mw": 206.1926553088124,
+        "scenario_vs_baseline_mw": -8.99952740142544
+      },
+      {
+        "timestamp": "2018-09-10T01:00:00Z",
+        "base_prediction": 22602.47007299735,
+        "scenario_prediction": 22753.14266580606,
+        "delta": 150.67259280871076,
+        "actual_load": 22558.0,
+        "baseline_vs_actual_mw": 44.470072997348325,
+        "scenario_vs_actual_mw": 195.14266580605909,
+        "scenario_vs_baseline_mw": 150.67259280871076
+      },
+      {
+        "timestamp": "2018-09-10T02:00:00Z",
+        "base_prediction": 22534.636514785143,
+        "scenario_prediction": 22562.280304835076,
+        "delta": 27.64379004993316,
+        "actual_load": 22548.0,
+        "baseline_vs_actual_mw": -13.363485214857064,
+        "scenario_vs_actual_mw": 14.280304835076095,
+        "scenario_vs_baseline_mw": 27.64379004993316
+      },
+      {
+        "timestamp": "2018-09-10T03:00:00Z",
+        "base_prediction": 23001.440049021356,
+        "scenario_prediction": 22963.104392635898,
+        "delta": -38.335656385457696,
+        "actual_load": 22848.0,
+        "baseline_vs_actual_mw": 153.44004902135566,
+        "scenario_vs_actual_mw": 115.10439263589797,
+        "scenario_vs_baseline_mw": -38.335656385457696
+      },
+      {
+        "timestamp": "2018-09-10T04:00:00Z",
+        "base_prediction": 24819.392807608292,
+        "scenario_prediction": 24979.888864384528,
+        "delta": 160.4960567762355,
+        "actual_load": 24896.0,
+        "baseline_vs_actual_mw": -76.60719239170794,
+        "scenario_vs_actual_mw": 83.88886438452755,
+        "scenario_vs_baseline_mw": 160.4960567762355
+      },
+      {
+        "timestamp": "2018-09-10T05:00:00Z",
+        "base_prediction": 28164.06622987221,
+        "scenario_prediction": 28177.210082327172,
+        "delta": 13.143852454963053,
+        "actual_load": 28055.0,
+        "baseline_vs_actual_mw": 109.06622987220908,
+        "scenario_vs_actual_mw": 122.21008232717213,
+        "scenario_vs_baseline_mw": 13.143852454963053
+      },
+      {
+        "timestamp": "2018-09-10T06:00:00Z",
+        "base_prediction": 29741.78629693923,
+        "scenario_prediction": 29810.16195952084,
+        "delta": 68.3756625816095,
+        "actual_load": 29359.0,
+        "baseline_vs_actual_mw": 382.78629693922994,
+        "scenario_vs_actual_mw": 451.16195952083945,
+        "scenario_vs_baseline_mw": 68.3756625816095
+      },
+      {
+        "timestamp": "2018-09-10T07:00:00Z",
+        "base_prediction": 30561.53743592027,
+        "scenario_prediction": 30711.17957888137,
+        "delta": 149.64214296110003,
+        "actual_load": 30170.0,
+        "baseline_vs_actual_mw": 391.53743592026876,
+        "scenario_vs_actual_mw": 541.1795788813688,
+        "scenario_vs_baseline_mw": 149.64214296110003
+      },
+      {
+        "timestamp": "2018-09-10T08:00:00Z",
+        "base_prediction": 30903.71457099971,
+        "scenario_prediction": 31164.59361343606,
+        "delta": 260.8790424363506,
+        "actual_load": 30620.0,
+        "baseline_vs_actual_mw": 283.7145709997094,
+        "scenario_vs_actual_mw": 544.59361343606,
+        "scenario_vs_baseline_mw": 260.8790424363506
+      },
+      {
+        "timestamp": "2018-09-10T09:00:00Z",
+        "base_prediction": 31129.623529217188,
+        "scenario_prediction": 31174.445335536784,
+        "delta": 44.82180631959636,
+        "actual_load": 30950.0,
+        "baseline_vs_actual_mw": 179.62352921718775,
+        "scenario_vs_actual_mw": 224.4453355367841,
+        "scenario_vs_baseline_mw": 44.82180631959636
+      },
+      {
+        "timestamp": "2018-09-10T10:00:00Z",
+        "base_prediction": 31252.088723356097,
+        "scenario_prediction": 31517.08610093342,
+        "delta": 264.99737757732146,
+        "actual_load": 31137.0,
+        "baseline_vs_actual_mw": 115.08872335609703,
+        "scenario_vs_actual_mw": 380.0861009334185,
+        "scenario_vs_baseline_mw": 264.99737757732146
+      },
+      {
+        "timestamp": "2018-09-10T11:00:00Z",
+        "base_prediction": 31262.257105790533,
+        "scenario_prediction": 31412.34111882813,
+        "delta": 150.0840130375982,
+        "actual_load": 31242.0,
+        "baseline_vs_actual_mw": 20.257105790533387,
+        "scenario_vs_actual_mw": 170.34111882813158,
+        "scenario_vs_baseline_mw": 150.0840130375982
+      },
+      {
+        "timestamp": "2018-09-10T12:00:00Z",
+        "base_prediction": 30440.49212037299,
+        "scenario_prediction": 30524.375396103675,
+        "delta": 83.88327573068455,
+        "actual_load": 30449.0,
+        "baseline_vs_actual_mw": -8.50787962700997,
+        "scenario_vs_actual_mw": 75.37539610367457,
+        "scenario_vs_baseline_mw": 83.88327573068455
+      },
+      {
+        "timestamp": "2018-09-10T13:00:00Z",
+        "base_prediction": 29815.59678437119,
+        "scenario_prediction": 29864.232119112396,
+        "delta": 48.63533474120413,
+        "actual_load": 29606.0,
+        "baseline_vs_actual_mw": 209.59678437119146,
+        "scenario_vs_actual_mw": 258.2321191123956,
+        "scenario_vs_baseline_mw": 48.63533474120413
+      },
+      {
+        "timestamp": "2018-09-10T14:00:00Z",
+        "base_prediction": 29497.450100679085,
+        "scenario_prediction": 29610.39027301176,
+        "delta": 112.94017233267368,
+        "actual_load": 29332.0,
+        "baseline_vs_actual_mw": 165.45010067908515,
+        "scenario_vs_actual_mw": 278.39027301175884,
+        "scenario_vs_baseline_mw": 112.94017233267368
+      },
+      {
+        "timestamp": "2018-09-10T15:00:00Z",
+        "base_prediction": 29450.358030064595,
+        "scenario_prediction": 29637.124662567563,
+        "delta": 186.7666325029677,
+        "actual_load": 29295.0,
+        "baseline_vs_actual_mw": 155.35803006459537,
+        "scenario_vs_actual_mw": 342.12466256756306,
+        "scenario_vs_baseline_mw": 186.7666325029677
+      },
+      {
+        "timestamp": "2018-09-10T16:00:00Z",
+        "base_prediction": 29196.87434154224,
+        "scenario_prediction": 29434.930781805382,
+        "delta": 238.05644026314258,
+        "actual_load": 28889.0,
+        "baseline_vs_actual_mw": 307.87434154223956,
+        "scenario_vs_actual_mw": 545.9307818053821,
+        "scenario_vs_baseline_mw": 238.05644026314258
+      },
+      {
+        "timestamp": "2018-09-10T17:00:00Z",
+        "base_prediction": 29771.88599276893,
+        "scenario_prediction": 29924.55642029638,
+        "delta": 152.67042752744965,
+        "actual_load": 29877.0,
+        "baseline_vs_actual_mw": -105.11400723106999,
+        "scenario_vs_actual_mw": 47.556420296379656,
+        "scenario_vs_baseline_mw": 152.67042752744965
+      },
+      {
+        "timestamp": "2018-09-10T18:00:00Z",
+        "base_prediction": 32052.30561761789,
+        "scenario_prediction": 32103.245307451394,
+        "delta": 50.93968983350351,
+        "actual_load": 32020.0,
+        "baseline_vs_actual_mw": 32.305617617890675,
+        "scenario_vs_actual_mw": 83.24530745139418,
+        "scenario_vs_baseline_mw": 50.93968983350351
+      },
+      {
+        "timestamp": "2018-09-10T19:00:00Z",
+        "base_prediction": 31373.170490868662,
+        "scenario_prediction": 31511.648456498584,
+        "delta": 138.47796562992153,
+        "actual_load": 31185.0,
+        "baseline_vs_actual_mw": 188.17049086866245,
+        "scenario_vs_actual_mw": 326.648456498584,
+        "scenario_vs_baseline_mw": 138.47796562992153
+      },
+      {
+        "timestamp": "2018-09-10T20:00:00Z",
+        "base_prediction": 28543.24332365856,
+        "scenario_prediction": 28723.309741779445,
+        "delta": 180.06641812088492,
+        "actual_load": 28374.0,
+        "baseline_vs_actual_mw": 169.24332365856026,
+        "scenario_vs_actual_mw": 349.3097417794452,
+        "scenario_vs_baseline_mw": 180.06641812088492
+      },
+      {
+        "timestamp": "2018-09-10T21:00:00Z",
+        "base_prediction": 26111.644490964773,
+        "scenario_prediction": 26197.008042783924,
+        "delta": 85.36355181915133,
+        "actual_load": 25963.0,
+        "baseline_vs_actual_mw": 148.64449096477256,
+        "scenario_vs_actual_mw": 234.00804278392388,
+        "scenario_vs_baseline_mw": 85.36355181915133
+      },
+      {
+        "timestamp": "2018-09-10T22:00:00Z",
+        "base_prediction": 26623.60420582846,
+        "scenario_prediction": 26595.377965240124,
+        "delta": -28.226240588333894,
+        "actual_load": 26988.0,
+        "baseline_vs_actual_mw": -364.39579417154164,
+        "scenario_vs_actual_mw": -392.62203475987553,
+        "scenario_vs_baseline_mw": -28.226240588333894
+      },
+      {
+        "timestamp": "2018-09-10T23:00:00Z",
+        "base_prediction": 25056.41403416027,
+        "scenario_prediction": 25168.899755972758,
+        "delta": 112.48572181248892,
+        "actual_load": 25419.0,
+        "baseline_vs_actual_mw": -362.5859658397312,
+        "scenario_vs_actual_mw": -250.1002440272423,
+        "scenario_vs_baseline_mw": 112.48572181248892
+      },
+      {
+        "timestamp": "2018-09-11T00:00:00Z",
+        "base_prediction": 23857.739427452936,
+        "scenario_prediction": 23997.742290842114,
+        "delta": 140.00286338917795,
+        "actual_load": 24266.0,
+        "baseline_vs_actual_mw": -408.26057254706393,
+        "scenario_vs_actual_mw": -268.257709157886,
+        "scenario_vs_baseline_mw": 140.00286338917795
+      },
+      {
+        "timestamp": "2018-09-11T01:00:00Z",
+        "base_prediction": 23462.510270363702,
+        "scenario_prediction": 23509.2555391264,
+        "delta": 46.74526876269738,
+        "actual_load": 23774.0,
+        "baseline_vs_actual_mw": -311.48972963629785,
+        "scenario_vs_actual_mw": -264.7444608736005,
+        "scenario_vs_baseline_mw": 46.74526876269738
+      },
+      {
+        "timestamp": "2018-09-11T02:00:00Z",
+        "base_prediction": 23326.099820558997,
+        "scenario_prediction": 23410.186578921614,
+        "delta": 84.08675836261682,
+        "actual_load": 23849.0,
+        "baseline_vs_actual_mw": -522.9001794410033,
+        "scenario_vs_actual_mw": -438.81342107838645,
+        "scenario_vs_baseline_mw": 84.08675836261682
+      },
+      {
+        "timestamp": "2018-09-11T03:00:00Z",
+        "base_prediction": 23829.864935549802,
+        "scenario_prediction": 23958.289907605,
+        "delta": 128.42497205519976,
+        "actual_load": 24386.0,
+        "baseline_vs_actual_mw": -556.1350644501981,
+        "scenario_vs_actual_mw": -427.71009239499836,
+        "scenario_vs_baseline_mw": 128.42497205519976
+      },
+      {
+        "timestamp": "2018-09-11T04:00:00Z",
+        "base_prediction": 25990.03666009851,
+        "scenario_prediction": 26183.891254046735,
+        "delta": 193.85459394822465,
+        "actual_load": 26777.0,
+        "baseline_vs_actual_mw": -786.9633399014892,
+        "scenario_vs_actual_mw": -593.1087459532646,
+        "scenario_vs_baseline_mw": 193.85459394822465
+      },
+      {
+        "timestamp": "2018-09-11T05:00:00Z",
+        "base_prediction": 29580.82526919461,
+        "scenario_prediction": 29657.465046890808,
+        "delta": 76.63977769619669,
+        "actual_load": 30333.0,
+        "baseline_vs_actual_mw": -752.1747308053891,
+        "scenario_vs_actual_mw": -675.5349531091924,
+        "scenario_vs_baseline_mw": 76.63977769619669
+      },
+      {
+        "timestamp": "2018-09-11T06:00:00Z",
+        "base_prediction": 31827.709999631843,
+        "scenario_prediction": 31793.298919469726,
+        "delta": -34.41108016211729,
+        "actual_load": 32222.0,
+        "baseline_vs_actual_mw": -394.29000036815705,
+        "scenario_vs_actual_mw": -428.70108053027434,
+        "scenario_vs_baseline_mw": -34.41108016211729
+      },
+      {
+        "timestamp": "2018-09-11T07:00:00Z",
+        "base_prediction": 32793.12352307325,
+        "scenario_prediction": 32826.63382701063,
+        "delta": 33.51030393737892,
+        "actual_load": 33228.0,
+        "baseline_vs_actual_mw": -434.8764769267509,
+        "scenario_vs_actual_mw": -401.366172989372,
+        "scenario_vs_baseline_mw": 33.51030393737892
+      },
+      {
+        "timestamp": "2018-09-11T08:00:00Z",
+        "base_prediction": 33359.44555889726,
+        "scenario_prediction": 33369.09754120795,
+        "delta": 9.651982310686435,
+        "actual_load": 33716.0,
+        "baseline_vs_actual_mw": -356.55444110273675,
+        "scenario_vs_actual_mw": -346.9024587920503,
+        "scenario_vs_baseline_mw": 9.651982310686435
+      },
+      {
+        "timestamp": "2018-09-11T09:00:00Z",
+        "base_prediction": 33298.57738819482,
+        "scenario_prediction": 33421.495291313375,
+        "delta": 122.91790311855584,
+        "actual_load": 33491.0,
+        "baseline_vs_actual_mw": -192.42261180518108,
+        "scenario_vs_actual_mw": -69.50470868662524,
+        "scenario_vs_baseline_mw": 122.91790311855584
+      },
+      {
+        "timestamp": "2018-09-11T10:00:00Z",
+        "base_prediction": 33183.115948955296,
+        "scenario_prediction": 33250.72620432286,
+        "delta": 67.61025536756642,
+        "actual_load": 33461.0,
+        "baseline_vs_actual_mw": -277.8840510447044,
+        "scenario_vs_actual_mw": -210.27379567713797,
+        "scenario_vs_baseline_mw": 67.61025536756642
+      },
+      {
+        "timestamp": "2018-09-11T11:00:00Z",
+        "base_prediction": 32914.1190380073,
+        "scenario_prediction": 32938.98878170252,
+        "delta": 24.869743695220677,
+        "actual_load": 33324.0,
+        "baseline_vs_actual_mw": -409.88096199269785,
+        "scenario_vs_actual_mw": -385.01121829747717,
+        "scenario_vs_baseline_mw": 24.869743695220677
+      },
+      {
+        "timestamp": "2018-09-11T12:00:00Z",
+        "base_prediction": 31903.868583125564,
+        "scenario_prediction": 32155.67495443475,
+        "delta": 251.80637130918694,
+        "actual_load": 32381.0,
+        "baseline_vs_actual_mw": -477.1314168744357,
+        "scenario_vs_actual_mw": -225.32504556524873,
+        "scenario_vs_baseline_mw": 251.80637130918694
+      },
+      {
+        "timestamp": "2018-09-11T13:00:00Z",
+        "base_prediction": 31220.238306347397,
+        "scenario_prediction": 31340.191313693354,
+        "delta": 119.9530073459573,
+        "actual_load": 31624.0,
+        "baseline_vs_actual_mw": -403.76169365260284,
+        "scenario_vs_actual_mw": -283.80868630664554,
+        "scenario_vs_baseline_mw": 119.9530073459573
+      },
+      {
+        "timestamp": "2018-09-11T14:00:00Z",
+        "base_prediction": 30831.927348991547,
+        "scenario_prediction": 31107.035398668282,
+        "delta": 275.1080496767354,
+        "actual_load": 31245.0,
+        "baseline_vs_actual_mw": -413.07265100845325,
+        "scenario_vs_actual_mw": -137.96460133171786,
+        "scenario_vs_baseline_mw": 275.1080496767354
+      },
+      {
+        "timestamp": "2018-09-11T15:00:00Z",
+        "base_prediction": 31138.55937525418,
+        "scenario_prediction": 31176.70878668753,
+        "delta": 38.149411433350906,
+        "actual_load": 31587.0,
+        "baseline_vs_actual_mw": -448.44062474582097,
+        "scenario_vs_actual_mw": -410.29121331247006,
+        "scenario_vs_baseline_mw": 38.149411433350906
+      },
+      {
+        "timestamp": "2018-09-11T16:00:00Z",
+        "base_prediction": 32737.143686398762,
+        "scenario_prediction": 32884.04350011138,
+        "delta": 146.8998137126182,
+        "actual_load": 33608.0,
+        "baseline_vs_actual_mw": -870.8563136012381,
+        "scenario_vs_actual_mw": -723.9564998886199,
+        "scenario_vs_baseline_mw": 146.8998137126182
+      },
+      {
+        "timestamp": "2018-09-11T17:00:00Z",
+        "base_prediction": 34038.697177038666,
+        "scenario_prediction": 34125.78904849238,
+        "delta": 87.09187145371106,
+        "actual_load": 34001.0,
+        "baseline_vs_actual_mw": 37.69717703866627,
+        "scenario_vs_actual_mw": 124.78904849237733,
+        "scenario_vs_baseline_mw": 87.09187145371106
+      },
+      {
+        "timestamp": "2018-09-11T18:00:00Z",
+        "base_prediction": 33786.24445462086,
+        "scenario_prediction": 33761.07656964743,
+        "delta": -25.167884973430773,
+        "actual_load": 33905.0,
+        "baseline_vs_actual_mw": -118.75554537914286,
+        "scenario_vs_actual_mw": -143.92343035257363,
+        "scenario_vs_baseline_mw": -25.167884973430773
+      },
+      {
+        "timestamp": "2018-09-11T19:00:00Z",
+        "base_prediction": 32841.53590610045,
+        "scenario_prediction": 32981.487863150294,
+        "delta": 139.95195704984508,
+        "actual_load": 33009.0,
+        "baseline_vs_actual_mw": -167.4640938995508,
+        "scenario_vs_actual_mw": -27.512136849705712,
+        "scenario_vs_baseline_mw": 139.95195704984508
+      },
+      {
+        "timestamp": "2018-09-11T20:00:00Z",
+        "base_prediction": 30645.266987433773,
+        "scenario_prediction": 30672.453688255755,
+        "delta": 27.186700821981503,
+        "actual_load": 30869.0,
+        "baseline_vs_actual_mw": -223.73301256622653,
+        "scenario_vs_actual_mw": -196.54631174424503,
+        "scenario_vs_baseline_mw": 27.186700821981503
+      },
+      {
+        "timestamp": "2018-09-11T21:00:00Z",
+        "base_prediction": 28312.618939956985,
+        "scenario_prediction": 28284.855647212647,
+        "delta": -27.763292744337377,
+        "actual_load": 28717.0,
+        "baseline_vs_actual_mw": -404.38106004301517,
+        "scenario_vs_actual_mw": -432.14435278735255,
+        "scenario_vs_baseline_mw": -27.763292744337377
+      },
+      {
+        "timestamp": "2018-09-11T22:00:00Z",
+        "base_prediction": 25431.200592460544,
+        "scenario_prediction": 25480.309008038,
+        "delta": 49.10841557745516,
+        "actual_load": 25030.0,
+        "baseline_vs_actual_mw": 401.2005924605437,
+        "scenario_vs_actual_mw": 450.30900803799886,
+        "scenario_vs_baseline_mw": 49.10841557745516
+      },
+      {
+        "timestamp": "2018-09-11T23:00:00Z",
+        "base_prediction": 23472.308762826397,
+        "scenario_prediction": 23573.280526081653,
+        "delta": 100.97176325525652,
+        "actual_load": 23204.0,
+        "baseline_vs_actual_mw": 268.30876282639656,
+        "scenario_vs_actual_mw": 369.2805260816531,
+        "scenario_vs_baseline_mw": 100.97176325525652
+      },
+      {
+        "timestamp": "2018-09-12T00:00:00Z",
+        "base_prediction": 22137.576706404416,
+        "scenario_prediction": 22256.676068925597,
+        "delta": 119.09936252118132,
+        "actual_load": 21933.0,
+        "baseline_vs_actual_mw": 204.57670640441575,
+        "scenario_vs_actual_mw": 323.67606892559706,
+        "scenario_vs_baseline_mw": 119.09936252118132
+      },
+      {
+        "timestamp": "2018-09-12T01:00:00Z",
+        "base_prediction": 21331.980766702683,
+        "scenario_prediction": 21331.980766702683,
+        "delta": 0.0,
+        "actual_load": 21229.0,
+        "baseline_vs_actual_mw": 102.98076670268347,
+        "scenario_vs_actual_mw": 102.98076670268347,
+        "scenario_vs_baseline_mw": 0.0
+      },
+      {
+        "timestamp": "2018-09-12T02:00:00Z",
+        "base_prediction": 20915.00564772056,
+        "scenario_prediction": 21090.48579591626,
+        "delta": 175.48014819569653,
+        "actual_load": 20928.0,
+        "baseline_vs_actual_mw": -12.994352279438317,
+        "scenario_vs_actual_mw": 162.4857959162582,
+        "scenario_vs_baseline_mw": 175.48014819569653
+      },
+      {
+        "timestamp": "2018-09-12T03:00:00Z",
+        "base_prediction": 21022.754477552826,
+        "scenario_prediction": 20987.000966884938,
+        "delta": -35.753510667887895,
+        "actual_load": 20975.0,
+        "baseline_vs_actual_mw": 47.75447755282585,
+        "scenario_vs_actual_mw": 12.000966884937952,
+        "scenario_vs_baseline_mw": -35.753510667887895
+      },
+      {
+        "timestamp": "2018-09-12T04:00:00Z",
+        "base_prediction": 21608.161258354998,
+        "scenario_prediction": 21501.339453149907,
+        "delta": -106.82180520509064,
+        "actual_load": 21306.0,
+        "baseline_vs_actual_mw": 302.1612583549977,
+        "scenario_vs_actual_mw": 195.33945314990706,
+        "scenario_vs_baseline_mw": -106.82180520509064
+      },
+      {
+        "timestamp": "2018-09-12T05:00:00Z",
+        "base_prediction": 22555.676955220162,
+        "scenario_prediction": 22597.708408285234,
+        "delta": 42.03145306507213,
+        "actual_load": 22116.0,
+        "baseline_vs_actual_mw": 439.6769552201622,
+        "scenario_vs_actual_mw": 481.7084082852343,
+        "scenario_vs_baseline_mw": 42.03145306507213
+      },
+      {
+        "timestamp": "2018-09-12T06:00:00Z",
+        "base_prediction": 23314.354670005316,
+        "scenario_prediction": 23366.981098312343,
+        "delta": 52.6264283070268,
+        "actual_load": 22798.0,
+        "baseline_vs_actual_mw": 516.3546700053157,
+        "scenario_vs_actual_mw": 568.9810983123425,
+        "scenario_vs_baseline_mw": 52.6264283070268
+      },
+      {
+        "timestamp": "2018-09-12T07:00:00Z",
+        "base_prediction": 25179.67889937602,
+        "scenario_prediction": 25226.794192015757,
+        "delta": 47.11529263973716,
+        "actual_load": 24632.0,
+        "baseline_vs_actual_mw": 547.6788993760201,
+        "scenario_vs_actual_mw": 594.7941920157573,
+        "scenario_vs_baseline_mw": 47.11529263973716
+      },
+      {
+        "timestamp": "2018-09-12T08:00:00Z",
+        "base_prediction": 26752.171824890353,
+        "scenario_prediction": 26935.711812690588,
+        "delta": 183.5399878002354,
+        "actual_load": 26343.0,
+        "baseline_vs_actual_mw": 409.1718248903526,
+        "scenario_vs_actual_mw": 592.711812690588,
+        "scenario_vs_baseline_mw": 183.5399878002354
+      },
+      {
+        "timestamp": "2018-09-12T09:00:00Z",
+        "base_prediction": 27276.94712832369,
+        "scenario_prediction": 27567.406162476807,
+        "delta": 290.4590341531184,
+        "actual_load": 26939.0,
+        "baseline_vs_actual_mw": 337.94712832368896,
+        "scenario_vs_actual_mw": 628.4061624768074,
+        "scenario_vs_baseline_mw": 290.4590341531184
+      },
+      {
+        "timestamp": "2018-09-12T10:00:00Z",
+        "base_prediction": 26961.71946398781,
+        "scenario_prediction": 27136.561082642103,
+        "delta": 174.8416186542927,
+        "actual_load": 26719.0,
+        "baseline_vs_actual_mw": 242.71946398781074,
+        "scenario_vs_actual_mw": 417.56108264210343,
+        "scenario_vs_baseline_mw": 174.8416186542927
+      },
+      {
+        "timestamp": "2018-09-12T11:00:00Z",
+        "base_prediction": 27482.538588654163,
+        "scenario_prediction": 27546.915684844596,
+        "delta": 64.3770961904338,
+        "actual_load": 27004.0,
+        "baseline_vs_actual_mw": 478.5385886541626,
+        "scenario_vs_actual_mw": 542.9156848445964,
+        "scenario_vs_baseline_mw": 64.3770961904338
+      },
+      {
+        "timestamp": "2018-09-12T12:00:00Z",
+        "base_prediction": 27184.560982997253,
+        "scenario_prediction": 27484.18090375104,
+        "delta": 299.6199207537866,
+        "actual_load": 26961.0,
+        "baseline_vs_actual_mw": 223.56098299725272,
+        "scenario_vs_actual_mw": 523.1809037510393,
+        "scenario_vs_baseline_mw": 299.6199207537866
+      },
+      {
+        "timestamp": "2018-09-12T13:00:00Z",
+        "base_prediction": 26234.3034781656,
+        "scenario_prediction": 26423.486199485364,
+        "delta": 189.18272131976482,
+        "actual_load": 25929.0,
+        "baseline_vs_actual_mw": 305.3034781655988,
+        "scenario_vs_actual_mw": 494.4861994853636,
+        "scenario_vs_baseline_mw": 189.18272131976482
+      },
+      {
+        "timestamp": "2018-09-12T14:00:00Z",
+        "base_prediction": 25495.342201414514,
+        "scenario_prediction": 25763.026758263055,
+        "delta": 267.6845568485405,
+        "actual_load": 25271.0,
+        "baseline_vs_actual_mw": 224.34220141451442,
+        "scenario_vs_actual_mw": 492.02675826305494,
+        "scenario_vs_baseline_mw": 267.6845568485405
+      },
+      {
+        "timestamp": "2018-09-12T15:00:00Z",
+        "base_prediction": 26016.33244138316,
+        "scenario_prediction": 26234.874838639706,
+        "delta": 218.54239725654406,
+        "actual_load": 25716.0,
+        "baseline_vs_actual_mw": 300.3324413831615,
+        "scenario_vs_actual_mw": 518.8748386397056,
+        "scenario_vs_baseline_mw": 218.54239725654406
+      },
+      {
+        "timestamp": "2018-09-12T16:00:00Z",
+        "base_prediction": 28416.658867824266,
+        "scenario_prediction": 28636.679461592397,
+        "delta": 220.02059376813122,
+        "actual_load": 28110.0,
+        "baseline_vs_actual_mw": 306.65886782426605,
+        "scenario_vs_actual_mw": 526.6794615923973,
+        "scenario_vs_baseline_mw": 220.02059376813122
+      },
+      {
+        "timestamp": "2018-09-12T17:00:00Z",
+        "base_prediction": 29658.407872759668,
+        "scenario_prediction": 29665.490531698153,
+        "delta": 7.08265893848511,
+        "actual_load": 29330.0,
+        "baseline_vs_actual_mw": 328.40787275966795,
+        "scenario_vs_actual_mw": 335.49053169815306,
+        "scenario_vs_baseline_mw": 7.08265893848511
+      },
+      {
+        "timestamp": "2018-09-12T18:00:00Z",
+        "base_prediction": 30592.26092718116,
+        "scenario_prediction": 30603.69372794945,
+        "delta": 11.432800768288871,
+        "actual_load": 30626.0,
+        "baseline_vs_actual_mw": -33.739072818840214,
+        "scenario_vs_actual_mw": -22.306272050551343,
+        "scenario_vs_baseline_mw": 11.432800768288871
+      },
+      {
+        "timestamp": "2018-09-12T19:00:00Z",
+        "base_prediction": 30640.95241117698,
+        "scenario_prediction": 30791.974667906517,
+        "delta": 151.02225672953864,
+        "actual_load": 30560.0,
+        "baseline_vs_actual_mw": 80.95241117697879,
+        "scenario_vs_actual_mw": 231.97466790651742,
+        "scenario_vs_baseline_mw": 151.02225672953864
+      },
+      {
+        "timestamp": "2018-09-12T20:00:00Z",
+        "base_prediction": 29446.42665307893,
+        "scenario_prediction": 29528.286066400287,
+        "delta": 81.85941332135917,
+        "actual_load": 29309.0,
+        "baseline_vs_actual_mw": 137.4266530789282,
+        "scenario_vs_actual_mw": 219.28606640028738,
+        "scenario_vs_baseline_mw": 81.85941332135917
+      },
+      {
+        "timestamp": "2018-09-12T21:00:00Z",
+        "base_prediction": 26945.38700180163,
+        "scenario_prediction": 27145.99932438132,
+        "delta": 200.61232257968732,
+        "actual_load": 27139.0,
+        "baseline_vs_actual_mw": -193.6129981983686,
+        "scenario_vs_actual_mw": 6.999324381318729,
+        "scenario_vs_baseline_mw": 200.61232257968732
+      },
+      {
+        "timestamp": "2018-09-12T22:00:00Z",
+        "base_prediction": 26691.906494534804,
+        "scenario_prediction": 26999.717328879095,
+        "delta": 307.8108343442909,
+        "actual_load": 27069.0,
+        "baseline_vs_actual_mw": -377.09350546519636,
+        "scenario_vs_actual_mw": -69.28267112090543,
+        "scenario_vs_baseline_mw": 307.8108343442909
+      },
+      {
+        "timestamp": "2018-09-12T23:00:00Z",
+        "base_prediction": 25427.071474385528,
+        "scenario_prediction": 25650.736108859353,
+        "delta": 223.66463447382557,
+        "actual_load": 25692.0,
+        "baseline_vs_actual_mw": -264.92852561447216,
+        "scenario_vs_actual_mw": -41.26389114064659,
+        "scenario_vs_baseline_mw": 223.66463447382557
+      },
+      {
+        "timestamp": "2018-09-13T00:00:00Z",
+        "base_prediction": 24482.682208924754,
+        "scenario_prediction": 24675.730047395737,
+        "delta": 193.04783847098224,
+        "actual_load": 24679.0,
+        "baseline_vs_actual_mw": -196.31779107524562,
+        "scenario_vs_actual_mw": -3.2699526042633806,
+        "scenario_vs_baseline_mw": 193.04783847098224
+      },
+      {
+        "timestamp": "2018-09-13T01:00:00Z",
+        "base_prediction": 24311.12739727219,
+        "scenario_prediction": 24393.727633339346,
+        "delta": 82.60023606715549,
+        "actual_load": 24250.0,
+        "baseline_vs_actual_mw": 61.12739727219014,
+        "scenario_vs_actual_mw": 143.72763333934563,
+        "scenario_vs_baseline_mw": 82.60023606715549
+      },
+      {
+        "timestamp": "2018-09-13T02:00:00Z",
+        "base_prediction": 24074.605383169906,
+        "scenario_prediction": 24262.561870061516,
+        "delta": 187.95648689160953,
+        "actual_load": 24089.0,
+        "baseline_vs_actual_mw": -14.394616830093582,
+        "scenario_vs_actual_mw": 173.56187006151595,
+        "scenario_vs_baseline_mw": 187.95648689160953
+      },
+      {
+        "timestamp": "2018-09-13T03:00:00Z",
+        "base_prediction": 24416.91652072559,
+        "scenario_prediction": 24668.1263503747,
+        "delta": 251.20982964910945,
+        "actual_load": 24354.0,
+        "baseline_vs_actual_mw": 62.91652072559009,
+        "scenario_vs_actual_mw": 314.12635037469954,
+        "scenario_vs_baseline_mw": 251.20982964910945
+      },
+      {
+        "timestamp": "2018-09-13T04:00:00Z",
+        "base_prediction": 26399.390379811033,
+        "scenario_prediction": 26587.217414962437,
+        "delta": 187.82703515140383,
+        "actual_load": 26304.0,
+        "baseline_vs_actual_mw": 95.3903798110332,
+        "scenario_vs_actual_mw": 283.21741496243703,
+        "scenario_vs_baseline_mw": 187.82703515140383
+      },
+      {
+        "timestamp": "2018-09-13T05:00:00Z",
+        "base_prediction": 29392.69244332904,
+        "scenario_prediction": 29576.33584079946,
+        "delta": 183.6433974704196,
+        "actual_load": 29392.0,
+        "baseline_vs_actual_mw": 0.6924433290405432,
+        "scenario_vs_actual_mw": 184.33584079946013,
+        "scenario_vs_baseline_mw": 183.6433974704196
+      },
+      {
+        "timestamp": "2018-09-13T06:00:00Z",
+        "base_prediction": 31169.436188520092,
+        "scenario_prediction": 31208.917619549917,
+        "delta": 39.48143102982431,
+        "actual_load": 31119.0,
+        "baseline_vs_actual_mw": 50.4361885200924,
+        "scenario_vs_actual_mw": 89.91761954991671,
+        "scenario_vs_baseline_mw": 39.48143102982431
+      },
+      {
+        "timestamp": "2018-09-13T07:00:00Z",
+        "base_prediction": 32458.44904668906,
+        "scenario_prediction": 32695.33476235906,
+        "delta": 236.88571566999963,
+        "actual_load": 32563.0,
+        "baseline_vs_actual_mw": -104.5509533109398,
+        "scenario_vs_actual_mw": 132.33476235905982,
+        "scenario_vs_baseline_mw": 236.88571566999963
+      },
+      {
+        "timestamp": "2018-09-13T08:00:00Z",
+        "base_prediction": 33413.51530968391,
+        "scenario_prediction": 33624.41243309853,
+        "delta": 210.89712341461563,
+        "actual_load": 33541.0,
+        "baseline_vs_actual_mw": -127.48469031608693,
+        "scenario_vs_actual_mw": 83.41243309852871,
+        "scenario_vs_baseline_mw": 210.89712341461563
+      },
+      {
+        "timestamp": "2018-09-13T09:00:00Z",
+        "base_prediction": 34303.19593865277,
+        "scenario_prediction": 34346.7880417041,
+        "delta": 43.59210305133456,
+        "actual_load": 34307.0,
+        "baseline_vs_actual_mw": -3.8040613472330733,
+        "scenario_vs_actual_mw": 39.78804170410149,
+        "scenario_vs_baseline_mw": 43.59210305133456
+      },
+      {
+        "timestamp": "2018-09-13T10:00:00Z",
+        "base_prediction": 35150.33945550564,
+        "scenario_prediction": 35073.654640879104,
+        "delta": -76.6848146265329,
+        "actual_load": 35196.0,
+        "baseline_vs_actual_mw": -45.66054449436342,
+        "scenario_vs_actual_mw": -122.34535912089632,
+        "scenario_vs_baseline_mw": -76.6848146265329
+      },
+      {
+        "timestamp": "2018-09-13T11:00:00Z",
+        "base_prediction": 35598.4544753542,
+        "scenario_prediction": 35492.02027888834,
+        "delta": -106.43419646585971,
+        "actual_load": 35567.0,
+        "baseline_vs_actual_mw": 31.45447535419953,
+        "scenario_vs_actual_mw": -74.97972111166018,
+        "scenario_vs_baseline_mw": -106.43419646585971
+      },
+      {
+        "timestamp": "2018-09-13T12:00:00Z",
+        "base_prediction": 34864.8247297279,
+        "scenario_prediction": 35024.974817325834,
+        "delta": 160.15008759793272,
+        "actual_load": 34743.0,
+        "baseline_vs_actual_mw": 121.82472972790129,
+        "scenario_vs_actual_mw": 281.974817325834,
+        "scenario_vs_baseline_mw": 160.15008759793272
+      },
+      {
+        "timestamp": "2018-09-13T13:00:00Z",
+        "base_prediction": 34404.447258929715,
+        "scenario_prediction": 34460.23937822585,
+        "delta": 55.79211929613666,
+        "actual_load": 34343.0,
+        "baseline_vs_actual_mw": 61.447258929714735,
+        "scenario_vs_actual_mw": 117.2393782258514,
+        "scenario_vs_baseline_mw": 55.79211929613666
+      },
+      {
+        "timestamp": "2018-09-13T14:00:00Z",
+        "base_prediction": 34337.300626217824,
+        "scenario_prediction": 34393.125115789626,
+        "delta": 55.82448957180168,
+        "actual_load": 34414.0,
+        "baseline_vs_actual_mw": -76.69937378217583,
+        "scenario_vs_actual_mw": -20.874884210374148,
+        "scenario_vs_baseline_mw": 55.82448957180168
+      },
+      {
+        "timestamp": "2018-09-13T15:00:00Z",
+        "base_prediction": 34118.96053901687,
+        "scenario_prediction": 34218.58952999298,
+        "delta": 99.6289909761108,
+        "actual_load": 34431.0,
+        "baseline_vs_actual_mw": -312.03946098312736,
+        "scenario_vs_actual_mw": -212.41047000701656,
+        "scenario_vs_baseline_mw": 99.6289909761108
+      },
+      {
+        "timestamp": "2018-09-13T16:00:00Z",
+        "base_prediction": 33560.65101389699,
+        "scenario_prediction": 33773.28494048057,
+        "delta": 212.6339265835777,
+        "actual_load": 33843.0,
+        "baseline_vs_actual_mw": -282.34898610301025,
+        "scenario_vs_actual_mw": -69.71505951943254,
+        "scenario_vs_baseline_mw": 212.6339265835777
+      },
+      {
+        "timestamp": "2018-09-13T17:00:00Z",
+        "base_prediction": 33181.86656563846,
+        "scenario_prediction": 33207.355659170134,
+        "delta": 25.48909353167255,
+        "actual_load": 33250.0,
+        "baseline_vs_actual_mw": -68.1334343615381,
+        "scenario_vs_actual_mw": -42.64434082986554,
+        "scenario_vs_baseline_mw": 25.48909353167255
+      },
+      {
+        "timestamp": "2018-09-13T18:00:00Z",
+        "base_prediction": 33708.21002335151,
+        "scenario_prediction": 33705.14865372991,
+        "delta": -3.0613696215950768,
+        "actual_load": 34010.0,
+        "baseline_vs_actual_mw": -301.7899766484916,
+        "scenario_vs_actual_mw": -304.85134627008665,
+        "scenario_vs_baseline_mw": -3.0613696215950768
+      },
+      {
+        "timestamp": "2018-09-13T19:00:00Z",
+        "base_prediction": 33999.65646320813,
+        "scenario_prediction": 34122.377730691944,
+        "delta": 122.72126748381561,
+        "actual_load": 34176.0,
+        "baseline_vs_actual_mw": -176.34353679187188,
+        "scenario_vs_actual_mw": -53.622269308056275,
+        "scenario_vs_baseline_mw": 122.72126748381561
+      },
+      {
+        "timestamp": "2018-09-13T20:00:00Z",
+        "base_prediction": 31516.96368684916,
+        "scenario_prediction": 31420.99764313002,
+        "delta": -95.96604371914145,
+        "actual_load": 31216.0,
+        "baseline_vs_actual_mw": 300.9636868491616,
+        "scenario_vs_actual_mw": 204.99764313002015,
+        "scenario_vs_baseline_mw": -95.96604371914145
+      },
+      {
+        "timestamp": "2018-09-13T21:00:00Z",
+        "base_prediction": 28516.725595846303,
+        "scenario_prediction": 28744.199830119025,
+        "delta": 227.47423427272224,
+        "actual_load": 28775.0,
+        "baseline_vs_actual_mw": -258.2744041536971,
+        "scenario_vs_actual_mw": -30.800169880974863,
+        "scenario_vs_baseline_mw": 227.47423427272224
+      },
+      {
+        "timestamp": "2018-09-13T22:00:00Z",
+        "base_prediction": 27110.148049356034,
+        "scenario_prediction": 27147.24617717444,
+        "delta": 37.098127818404464,
+        "actual_load": 27319.0,
+        "baseline_vs_actual_mw": -208.85195064396612,
+        "scenario_vs_actual_mw": -171.75382282556166,
+        "scenario_vs_baseline_mw": 37.098127818404464
+      },
+      {
+        "timestamp": "2018-09-13T23:00:00Z",
+        "base_prediction": 25633.673220449524,
+        "scenario_prediction": 25742.277623619135,
+        "delta": 108.60440316961103,
+        "actual_load": 25950.0,
+        "baseline_vs_actual_mw": -316.3267795504762,
+        "scenario_vs_actual_mw": -207.72237638086517,
+        "scenario_vs_baseline_mw": 108.60440316961103
+      },
+      {
+        "timestamp": "2018-09-14T00:00:00Z",
+        "base_prediction": 24695.350898075194,
+        "scenario_prediction": 24817.04723728053,
+        "delta": 121.6963392053367,
+        "actual_load": 24949.0,
+        "baseline_vs_actual_mw": -253.64910192480602,
+        "scenario_vs_actual_mw": -131.95276271946932,
+        "scenario_vs_baseline_mw": 121.6963392053367
+      },
+      {
+        "timestamp": "2018-09-14T01:00:00Z",
+        "base_prediction": 24316.164094803808,
+        "scenario_prediction": 24379.96323309512,
+        "delta": 63.799138291313284,
+        "actual_load": 24603.0,
+        "baseline_vs_actual_mw": -286.83590519619247,
+        "scenario_vs_actual_mw": -223.0367669048792,
+        "scenario_vs_baseline_mw": 63.799138291313284
+      },
+      {
+        "timestamp": "2018-09-14T02:00:00Z",
+        "base_prediction": 24060.84098292568,
+        "scenario_prediction": 24265.236799390674,
+        "delta": 204.3958164649921,
+        "actual_load": 24333.0,
+        "baseline_vs_actual_mw": -272.1590170743184,
+        "scenario_vs_actual_mw": -67.7632006093263,
+        "scenario_vs_baseline_mw": 204.3958164649921
+      },
+      {
+        "timestamp": "2018-09-14T03:00:00Z",
+        "base_prediction": 24335.128276313488,
+        "scenario_prediction": 24459.451173985388,
+        "delta": 124.32289767190014,
+        "actual_load": 24671.0,
+        "baseline_vs_actual_mw": -335.87172368651227,
+        "scenario_vs_actual_mw": -211.54882601461213,
+        "scenario_vs_baseline_mw": 124.32289767190014
+      },
+      {
+        "timestamp": "2018-09-14T04:00:00Z",
+        "base_prediction": 26386.610233235293,
+        "scenario_prediction": 26585.635765668078,
+        "delta": 199.02553243278453,
+        "actual_load": 26691.0,
+        "baseline_vs_actual_mw": -304.389766764707,
+        "scenario_vs_actual_mw": -105.36423433192249,
+        "scenario_vs_baseline_mw": 199.02553243278453
+      },
+      {
+        "timestamp": "2018-09-14T05:00:00Z",
+        "base_prediction": 29379.285106072228,
+        "scenario_prediction": 29470.47720297027,
+        "delta": 91.1920968980412,
+        "actual_load": 29643.0,
+        "baseline_vs_actual_mw": -263.7148939277722,
+        "scenario_vs_actual_mw": -172.522797029731,
+        "scenario_vs_baseline_mw": 91.1920968980412
+      },
+      {
+        "timestamp": "2018-09-14T06:00:00Z",
+        "base_prediction": 31182.963184813547,
+        "scenario_prediction": 31181.881038453415,
+        "delta": -1.0821463601314463,
+        "actual_load": 31117.0,
+        "baseline_vs_actual_mw": 65.96318481354683,
+        "scenario_vs_actual_mw": 64.88103845341539,
+        "scenario_vs_baseline_mw": -1.0821463601314463
+      },
+      {
+        "timestamp": "2018-09-14T07:00:00Z",
+        "base_prediction": 32396.739852055536,
+        "scenario_prediction": 32529.268545191244,
+        "delta": 132.52869313570773,
+        "actual_load": 32566.0,
+        "baseline_vs_actual_mw": -169.26014794446382,
+        "scenario_vs_actual_mw": -36.7314548087561,
+        "scenario_vs_baseline_mw": 132.52869313570773
+      },
+      {
+        "timestamp": "2018-09-14T08:00:00Z",
+        "base_prediction": 33584.29444621677,
+        "scenario_prediction": 33599.713601936404,
+        "delta": 15.419155719631817,
+        "actual_load": 33649.0,
+        "baseline_vs_actual_mw": -64.70555378322751,
+        "scenario_vs_actual_mw": -49.2863980635957,
+        "scenario_vs_baseline_mw": 15.419155719631817
+      },
+      {
+        "timestamp": "2018-09-14T09:00:00Z",
+        "base_prediction": 34266.70132355857,
+        "scenario_prediction": 34325.818589619696,
+        "delta": 59.11726606112643,
+        "actual_load": 34395.0,
+        "baseline_vs_actual_mw": -128.29867644143087,
+        "scenario_vs_actual_mw": -69.18141038030444,
+        "scenario_vs_baseline_mw": 59.11726606112643
+      },
+      {
+        "timestamp": "2018-09-14T10:00:00Z",
+        "base_prediction": 34943.70355004619,
+        "scenario_prediction": 35044.740758165666,
+        "delta": 101.03720811947278,
+        "actual_load": 35271.0,
+        "baseline_vs_actual_mw": -327.2964499538066,
+        "scenario_vs_actual_mw": -226.2592418343338,
+        "scenario_vs_baseline_mw": 101.03720811947278
+      },
+      {
+        "timestamp": "2018-09-14T11:00:00Z",
+        "base_prediction": 35272.13857655943,
+        "scenario_prediction": 35470.976248454375,
+        "delta": 198.83767189494392,
+        "actual_load": 35585.0,
+        "baseline_vs_actual_mw": -312.8614234405686,
+        "scenario_vs_actual_mw": -114.02375154562469,
+        "scenario_vs_baseline_mw": 198.83767189494392
+      },
+      {
+        "timestamp": "2018-09-14T12:00:00Z",
+        "base_prediction": 34565.505934203,
+        "scenario_prediction": 34698.88583135639,
+        "delta": 133.37989715339063,
+        "actual_load": 34693.0,
+        "baseline_vs_actual_mw": -127.49406579700008,
+        "scenario_vs_actual_mw": 5.885831356390554,
+        "scenario_vs_baseline_mw": 133.37989715339063
+      },
+      {
+        "timestamp": "2018-09-14T13:00:00Z",
+        "base_prediction": 33838.732635878245,
+        "scenario_prediction": 34043.69984259438,
+        "delta": 204.9672067161373,
+        "actual_load": 33912.0,
+        "baseline_vs_actual_mw": -73.26736412175524,
+        "scenario_vs_actual_mw": 131.69984259438206,
+        "scenario_vs_baseline_mw": 204.9672067161373
+      },
+      {
+        "timestamp": "2018-09-14T14:00:00Z",
+        "base_prediction": 33627.658486979984,
+        "scenario_prediction": 33746.210125864025,
+        "delta": 118.55163888404059,
+        "actual_load": 33615.0,
+        "baseline_vs_actual_mw": 12.658486979984445,
+        "scenario_vs_actual_mw": 131.21012586402503,
+        "scenario_vs_baseline_mw": 118.55163888404059
+      },
+      {
+        "timestamp": "2018-09-14T15:00:00Z",
+        "base_prediction": 33408.65427202631,
+        "scenario_prediction": 33657.897694034385,
+        "delta": 249.24342200807587,
+        "actual_load": 33462.0,
+        "baseline_vs_actual_mw": -53.34572797369037,
+        "scenario_vs_actual_mw": 195.8976940343855,
+        "scenario_vs_baseline_mw": 249.24342200807587
+      },
+      {
+        "timestamp": "2018-09-14T16:00:00Z",
+        "base_prediction": 32781.522843953004,
+        "scenario_prediction": 32973.544756393036,
+        "delta": 192.02191244003188,
+        "actual_load": 32750.0,
+        "baseline_vs_actual_mw": 31.522843953003758,
+        "scenario_vs_actual_mw": 223.54475639303564,
+        "scenario_vs_baseline_mw": 192.02191244003188
+      },
+      {
+        "timestamp": "2018-09-14T17:00:00Z",
+        "base_prediction": 32318.05352921907,
+        "scenario_prediction": 32378.996851655455,
+        "delta": 60.94332243638564,
+        "actual_load": 32255.0,
+        "baseline_vs_actual_mw": 63.05352921906888,
+        "scenario_vs_actual_mw": 123.99685165545452,
+        "scenario_vs_baseline_mw": 60.94332243638564
+      },
+      {
+        "timestamp": "2018-09-14T18:00:00Z",
+        "base_prediction": 32910.1059111269,
+        "scenario_prediction": 33026.2948117584,
+        "delta": 116.1889006315032,
+        "actual_load": 32894.0,
+        "baseline_vs_actual_mw": 16.105911126898718,
+        "scenario_vs_actual_mw": 132.29481175840192,
+        "scenario_vs_baseline_mw": 116.1889006315032
+      },
+      {
+        "timestamp": "2018-09-14T19:00:00Z",
+        "base_prediction": 32909.105873147695,
+        "scenario_prediction": 33114.715477174985,
+        "delta": 205.6096040272896,
+        "actual_load": 32850.0,
+        "baseline_vs_actual_mw": 59.10587314769509,
+        "scenario_vs_actual_mw": 264.7154771749847,
+        "scenario_vs_baseline_mw": 205.6096040272896
+      },
+      {
+        "timestamp": "2018-09-14T20:00:00Z",
+        "base_prediction": 30268.343644098837,
+        "scenario_prediction": 30477.50391721281,
+        "delta": 209.16027311397193,
+        "actual_load": 30181.0,
+        "baseline_vs_actual_mw": 87.3436440988371,
+        "scenario_vs_actual_mw": 296.50391721280903,
+        "scenario_vs_baseline_mw": 209.16027311397193
+      },
+      {
+        "timestamp": "2018-09-14T21:00:00Z",
+        "base_prediction": 28165.65556302142,
+        "scenario_prediction": 28140.757568775494,
+        "delta": -24.897994245926384,
+        "actual_load": 28039.0,
+        "baseline_vs_actual_mw": 126.65556302142068,
+        "scenario_vs_actual_mw": 101.75756877549429,
+        "scenario_vs_baseline_mw": -24.897994245926384
+      },
+      {
+        "timestamp": "2018-09-14T22:00:00Z",
+        "base_prediction": 26700.986853907918,
+        "scenario_prediction": 26847.887788138964,
+        "delta": 146.90093423104554,
+        "actual_load": 26866.0,
+        "baseline_vs_actual_mw": -165.01314609208202,
+        "scenario_vs_actual_mw": -18.112211861036485,
+        "scenario_vs_baseline_mw": 146.90093423104554
+      },
+      {
+        "timestamp": "2018-09-14T23:00:00Z",
+        "base_prediction": 25526.687734497315,
+        "scenario_prediction": 25613.210605677654,
+        "delta": 86.52287118033928,
+        "actual_load": 25563.0,
+        "baseline_vs_actual_mw": -36.31226550268548,
+        "scenario_vs_actual_mw": 50.2106056776538,
+        "scenario_vs_baseline_mw": 86.52287118033928
+      },
+      {
+        "timestamp": "2018-09-15T00:00:00Z",
+        "base_prediction": 24318.459450742368,
+        "scenario_prediction": 24451.271668015677,
+        "delta": 132.81221727330922,
+        "actual_load": 24335.0,
+        "baseline_vs_actual_mw": -16.540549257631938,
+        "scenario_vs_actual_mw": 116.27166801567728,
+        "scenario_vs_baseline_mw": 132.81221727330922
+      },
+      {
+        "timestamp": "2018-09-15T01:00:00Z",
+        "base_prediction": 23798.210120593867,
+        "scenario_prediction": 23806.213488762332,
+        "delta": 8.003368168465386,
+        "actual_load": 23691.0,
+        "baseline_vs_actual_mw": 107.21012059386703,
+        "scenario_vs_actual_mw": 115.21348876233242,
+        "scenario_vs_baseline_mw": 8.003368168465386
+      },
+      {
+        "timestamp": "2018-09-15T02:00:00Z",
+        "base_prediction": 23253.022785340017,
+        "scenario_prediction": 23435.60580899068,
+        "delta": 182.58302365066265,
+        "actual_load": 23123.0,
+        "baseline_vs_actual_mw": 130.02278534001744,
+        "scenario_vs_actual_mw": 312.6058089906801,
+        "scenario_vs_baseline_mw": 182.58302365066265
+      },
+      {
+        "timestamp": "2018-09-15T03:00:00Z",
+        "base_prediction": 23016.72617752132,
+        "scenario_prediction": 23055.41865889272,
+        "delta": 38.69248137139948,
+        "actual_load": 22880.0,
+        "baseline_vs_actual_mw": 136.7261775213192,
+        "scenario_vs_actual_mw": 175.41865889271867,
+        "scenario_vs_baseline_mw": 38.69248137139948
+      },
+      {
+        "timestamp": "2018-09-15T04:00:00Z",
+        "base_prediction": 23313.178434714908,
+        "scenario_prediction": 23436.25853303768,
+        "delta": 123.08009832277094,
+        "actual_load": 23240.0,
+        "baseline_vs_actual_mw": 73.17843471490778,
+        "scenario_vs_actual_mw": 196.25853303767872,
+        "scenario_vs_baseline_mw": 123.08009832277094
+      },
+      {
+        "timestamp": "2018-09-15T05:00:00Z",
+        "base_prediction": 24333.671007629488,
+        "scenario_prediction": 24332.79575402064,
+        "delta": -0.8752536088468332,
+        "actual_load": 24062.0,
+        "baseline_vs_actual_mw": 271.6710076294876,
+        "scenario_vs_actual_mw": 270.79575402064074,
+        "scenario_vs_baseline_mw": -0.8752536088468332
+      },
+      {
+        "timestamp": "2018-09-15T06:00:00Z",
+        "base_prediction": 25087.245684331352,
+        "scenario_prediction": 25247.00168644084,
+        "delta": 159.75600210948687,
+        "actual_load": 24844.0,
+        "baseline_vs_actual_mw": 243.2456843313521,
+        "scenario_vs_actual_mw": 403.00168644083897,
+        "scenario_vs_baseline_mw": 159.75600210948687
+      },
+      {
+        "timestamp": "2018-09-15T07:00:00Z",
+        "base_prediction": 27182.461916163153,
+        "scenario_prediction": 27355.748009016384,
+        "delta": 173.28609285323182,
+        "actual_load": 27171.0,
+        "baseline_vs_actual_mw": 11.461916163152637,
+        "scenario_vs_actual_mw": 184.74800901638446,
+        "scenario_vs_baseline_mw": 173.28609285323182
+      },
+      {
+        "timestamp": "2018-09-15T08:00:00Z",
+        "base_prediction": 28791.87746855557,
+        "scenario_prediction": 28974.15150223759,
+        "delta": 182.27403368202067,
+        "actual_load": 28697.0,
+        "baseline_vs_actual_mw": 94.87746855556907,
+        "scenario_vs_actual_mw": 277.15150223758974,
+        "scenario_vs_baseline_mw": 182.27403368202067
+      },
+      {
+        "timestamp": "2018-09-15T09:00:00Z",
+        "base_prediction": 29492.437652267497,
+        "scenario_prediction": 29660.24996061557,
+        "delta": 167.81230834807138,
+        "actual_load": 29378.0,
+        "baseline_vs_actual_mw": 114.43765226749747,
+        "scenario_vs_actual_mw": 282.24996061556885,
+        "scenario_vs_baseline_mw": 167.81230834807138
+      },
+      {
+        "timestamp": "2018-09-15T10:00:00Z",
+        "base_prediction": 30047.400051951165,
+        "scenario_prediction": 30202.512904564588,
+        "delta": 155.11285261342346,
+        "actual_load": 29663.0,
+        "baseline_vs_actual_mw": 384.40005195116464,
+        "scenario_vs_actual_mw": 539.5129045645881,
+        "scenario_vs_baseline_mw": 155.11285261342346
+      },
+      {
+        "timestamp": "2018-09-15T11:00:00Z",
+        "base_prediction": 30290.651557296052,
+        "scenario_prediction": 30379.47099566112,
+        "delta": 88.81943836506616,
+        "actual_load": 29951.0,
+        "baseline_vs_actual_mw": 339.6515572960525,
+        "scenario_vs_actual_mw": 428.47099566111865,
+        "scenario_vs_baseline_mw": 88.81943836506616
+      },
+      {
+        "timestamp": "2018-09-15T12:00:00Z",
+        "base_prediction": 29825.99623690816,
+        "scenario_prediction": 29875.06679352597,
+        "delta": 49.070556617811235,
+        "actual_load": 29430.0,
+        "baseline_vs_actual_mw": 395.9962369081586,
+        "scenario_vs_actual_mw": 445.06679352596984,
+        "scenario_vs_baseline_mw": 49.070556617811235
+      },
+      {
+        "timestamp": "2018-09-15T13:00:00Z",
+        "base_prediction": 28834.99319212758,
+        "scenario_prediction": 28957.231558762258,
+        "delta": 122.23836663467955,
+        "actual_load": 28204.0,
+        "baseline_vs_actual_mw": 630.9931921275784,
+        "scenario_vs_actual_mw": 753.2315587622579,
+        "scenario_vs_baseline_mw": 122.23836663467955
+      },
+      {
+        "timestamp": "2018-09-15T14:00:00Z",
+        "base_prediction": 27927.136780988807,
+        "scenario_prediction": 28195.87465089598,
+        "delta": 268.7378699071742,
+        "actual_load": 27598.0,
+        "baseline_vs_actual_mw": 329.136780988807,
+        "scenario_vs_actual_mw": 597.8746508959812,
+        "scenario_vs_baseline_mw": 268.7378699071742
+      },
+      {
+        "timestamp": "2018-09-15T15:00:00Z",
+        "base_prediction": 27591.229615098924,
+        "scenario_prediction": 27863.2805896369,
+        "delta": 272.050974537975,
+        "actual_load": 27446.0,
+        "baseline_vs_actual_mw": 145.2296150989241,
+        "scenario_vs_actual_mw": 417.2805896368991,
+        "scenario_vs_baseline_mw": 272.050974537975
+      },
+      {
+        "timestamp": "2018-09-15T16:00:00Z",
+        "base_prediction": 27422.759312729067,
+        "scenario_prediction": 27555.722369650633,
+        "delta": 132.96305692156602,
+        "actual_load": 27201.0,
+        "baseline_vs_actual_mw": 221.75931272906746,
+        "scenario_vs_actual_mw": 354.7223696506335,
+        "scenario_vs_baseline_mw": 132.96305692156602
+      },
+      {
+        "timestamp": "2018-09-15T17:00:00Z",
+        "base_prediction": 27502.497947480424,
+        "scenario_prediction": 27576.305629330294,
+        "delta": 73.80768184987028,
+        "actual_load": 27217.0,
+        "baseline_vs_actual_mw": 285.49794748042405,
+        "scenario_vs_actual_mw": 359.3056293302943,
+        "scenario_vs_baseline_mw": 73.80768184987028
+      },
+      {
+        "timestamp": "2018-09-15T18:00:00Z",
+        "base_prediction": 28790.246963539306,
+        "scenario_prediction": 28951.070323476804,
+        "delta": 160.82335993749803,
+        "actual_load": 28443.0,
+        "baseline_vs_actual_mw": 347.2469635393063,
+        "scenario_vs_actual_mw": 508.07032347680433,
+        "scenario_vs_baseline_mw": 160.82335993749803
+      },
+      {
+        "timestamp": "2018-09-15T19:00:00Z",
+        "base_prediction": 29589.91294566387,
+        "scenario_prediction": 29701.20491152292,
+        "delta": 111.29196585905083,
+        "actual_load": 29483.0,
+        "baseline_vs_actual_mw": 106.91294566386932,
+        "scenario_vs_actual_mw": 218.20491152292016,
+        "scenario_vs_baseline_mw": 111.29196585905083
+      },
+      {
+        "timestamp": "2018-09-15T20:00:00Z",
+        "base_prediction": 27688.564365448256,
+        "scenario_prediction": 27885.267814739935,
+        "delta": 196.70344929167914,
+        "actual_load": 27755.0,
+        "baseline_vs_actual_mw": -66.43563455174444,
+        "scenario_vs_actual_mw": 130.2678147399347,
+        "scenario_vs_baseline_mw": 196.70344929167914
+      },
+      {
+        "timestamp": "2018-09-15T21:00:00Z",
+        "base_prediction": 26133.38306188591,
+        "scenario_prediction": 26135.017347626148,
+        "delta": 1.6342857402378286,
+        "actual_load": 26180.0,
+        "baseline_vs_actual_mw": -46.61693811408986,
+        "scenario_vs_actual_mw": -44.982652373852034,
+        "scenario_vs_baseline_mw": 1.6342857402378286
+      },
+      {
+        "timestamp": "2018-09-15T22:00:00Z",
+        "base_prediction": 24512.746882467654,
+        "scenario_prediction": 24665.812666562073,
+        "delta": 153.06578409441863,
+        "actual_load": 24626.0,
+        "baseline_vs_actual_mw": -113.25311753234564,
+        "scenario_vs_actual_mw": 39.81266656207299,
+        "scenario_vs_baseline_mw": 153.06578409441863
+      },
+      {
+        "timestamp": "2018-09-15T23:00:00Z",
+        "base_prediction": 23302.053618621387,
+        "scenario_prediction": 23437.607521679638,
+        "delta": 135.5539030582513,
+        "actual_load": 23238.0,
+        "baseline_vs_actual_mw": 64.0536186213867,
+        "scenario_vs_actual_mw": 199.607521679638,
+        "scenario_vs_baseline_mw": 135.5539030582513
+      },
+      {
+        "timestamp": "2018-09-16T00:00:00Z",
+        "base_prediction": 22267.001785276367,
+        "scenario_prediction": 22279.797394010206,
+        "delta": 12.79560873383889,
+        "actual_load": 22120.0,
+        "baseline_vs_actual_mw": 147.00178527636672,
+        "scenario_vs_actual_mw": 159.7973940102056,
+        "scenario_vs_baseline_mw": 12.79560873383889
+      }
+    ],
+    "energy_deltas_gwh": {
+      "baseline_vs_actual": -1.3097684512502965,
+      "scenario_vs_actual": 15.109828532027397,
+      "scenario_vs_baseline": 16.419596983277692
+    },
+    "energy_delta_mean_mw": {
+      "baseline_vs_actual": -9.0328858706917,
+      "scenario_vs_actual": 104.20571401398205,
+      "scenario_vs_baseline": 113.23859988467375
+    },
+    "base_mix_mean": {
+      "generation_solar": 1257.38,
+      "generation_wind_onshore": 4785.9,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.32,
+      "generation_nuclear": 6600.5,
+      "generation_fossil_gas": 6325.36,
+      "generation_hydro_water_reservoir": 2064.16,
+      "generation_biomass": 346.71
+    },
+    "scenario_mix_mean": {
+      "generation_solar": 314.34,
+      "generation_wind_onshore": 4785.9,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.32,
+      "generation_nuclear": 6600.5,
+      "generation_fossil_gas": 6325.36,
+      "generation_hydro_water_reservoir": 2064.16,
+      "generation_biomass": 346.71
+    }
+  },
+  "Heatwave": {
+    "predictions": [
+      {
+        "timestamp": "2018-09-10T00:00:00Z",
+        "base_prediction": 23015.192182710238,
+        "scenario_prediction": 24062.830973949734,
+        "delta": 1047.6387912394966,
+        "actual_load": 22800.0,
+        "baseline_vs_actual_mw": 215.19218271023783,
+        "scenario_vs_actual_mw": 1262.8309739497345,
+        "scenario_vs_baseline_mw": 1047.6387912394966
+      },
+      {
+        "timestamp": "2018-09-10T01:00:00Z",
+        "base_prediction": 22602.47007299735,
+        "scenario_prediction": 23821.191796845436,
+        "delta": 1218.721723848088,
+        "actual_load": 22558.0,
+        "baseline_vs_actual_mw": 44.470072997348325,
+        "scenario_vs_actual_mw": 1263.1917968454363,
+        "scenario_vs_baseline_mw": 1218.721723848088
+      },
+      {
+        "timestamp": "2018-09-10T02:00:00Z",
+        "base_prediction": 22534.636514785143,
+        "scenario_prediction": 23648.871067738153,
+        "delta": 1114.2345529530103,
+        "actual_load": 22548.0,
+        "baseline_vs_actual_mw": -13.363485214857064,
+        "scenario_vs_actual_mw": 1100.8710677381532,
+        "scenario_vs_baseline_mw": 1114.2345529530103
+      },
+      {
+        "timestamp": "2018-09-10T03:00:00Z",
+        "base_prediction": 23001.440049021356,
+        "scenario_prediction": 24035.28608570917,
+        "delta": 1033.8460366878135,
+        "actual_load": 22848.0,
+        "baseline_vs_actual_mw": 153.44004902135566,
+        "scenario_vs_actual_mw": 1187.2860857091691,
+        "scenario_vs_baseline_mw": 1033.8460366878135
+      },
+      {
+        "timestamp": "2018-09-10T04:00:00Z",
+        "base_prediction": 24819.392807608292,
+        "scenario_prediction": 26140.413168341613,
+        "delta": 1321.0203607333206,
+        "actual_load": 24896.0,
+        "baseline_vs_actual_mw": -76.60719239170794,
+        "scenario_vs_actual_mw": 1244.4131683416126,
+        "scenario_vs_baseline_mw": 1321.0203607333206
+      },
+      {
+        "timestamp": "2018-09-10T05:00:00Z",
+        "base_prediction": 28164.06622987221,
+        "scenario_prediction": 29376.609522252515,
+        "delta": 1212.5432923803055,
+        "actual_load": 28055.0,
+        "baseline_vs_actual_mw": 109.06622987220908,
+        "scenario_vs_actual_mw": 1321.6095222525146,
+        "scenario_vs_baseline_mw": 1212.5432923803055
+      },
+      {
+        "timestamp": "2018-09-10T06:00:00Z",
+        "base_prediction": 29741.78629693923,
+        "scenario_prediction": 30751.693920989164,
+        "delta": 1009.9076240499344,
+        "actual_load": 29359.0,
+        "baseline_vs_actual_mw": 382.78629693922994,
+        "scenario_vs_actual_mw": 1392.6939209891643,
+        "scenario_vs_baseline_mw": 1009.9076240499344
+      },
+      {
+        "timestamp": "2018-09-10T07:00:00Z",
+        "base_prediction": 30561.53743592027,
+        "scenario_prediction": 31724.485828430345,
+        "delta": 1162.9483925100758,
+        "actual_load": 30170.0,
+        "baseline_vs_actual_mw": 391.53743592026876,
+        "scenario_vs_actual_mw": 1554.4858284303446,
+        "scenario_vs_baseline_mw": 1162.9483925100758
+      },
+      {
+        "timestamp": "2018-09-10T08:00:00Z",
+        "base_prediction": 30903.71457099971,
+        "scenario_prediction": 32062.345753814334,
+        "delta": 1158.6311828146245,
+        "actual_load": 30620.0,
+        "baseline_vs_actual_mw": 283.7145709997094,
+        "scenario_vs_actual_mw": 1442.3457538143339,
+        "scenario_vs_baseline_mw": 1158.6311828146245
+      },
+      {
+        "timestamp": "2018-09-10T09:00:00Z",
+        "base_prediction": 31129.623529217188,
+        "scenario_prediction": 32279.329160867193,
+        "delta": 1149.7056316500057,
+        "actual_load": 30950.0,
+        "baseline_vs_actual_mw": 179.62352921718775,
+        "scenario_vs_actual_mw": 1329.3291608671934,
+        "scenario_vs_baseline_mw": 1149.7056316500057
+      },
+      {
+        "timestamp": "2018-09-10T10:00:00Z",
+        "base_prediction": 31252.088723356097,
+        "scenario_prediction": 32521.9267868948,
+        "delta": 1269.8380635387039,
+        "actual_load": 31137.0,
+        "baseline_vs_actual_mw": 115.08872335609703,
+        "scenario_vs_actual_mw": 1384.926786894801,
+        "scenario_vs_baseline_mw": 1269.8380635387039
+      },
+      {
+        "timestamp": "2018-09-10T11:00:00Z",
+        "base_prediction": 31262.257105790533,
+        "scenario_prediction": 32494.180983249436,
+        "delta": 1231.923877458903,
+        "actual_load": 31242.0,
+        "baseline_vs_actual_mw": 20.257105790533387,
+        "scenario_vs_actual_mw": 1252.1809832494364,
+        "scenario_vs_baseline_mw": 1231.923877458903
+      },
+      {
+        "timestamp": "2018-09-10T12:00:00Z",
+        "base_prediction": 30440.49212037299,
+        "scenario_prediction": 31632.07244108514,
+        "delta": 1191.5803207121498,
+        "actual_load": 30449.0,
+        "baseline_vs_actual_mw": -8.50787962700997,
+        "scenario_vs_actual_mw": 1183.0724410851399,
+        "scenario_vs_baseline_mw": 1191.5803207121498
+      },
+      {
+        "timestamp": "2018-09-10T13:00:00Z",
+        "base_prediction": 29815.59678437119,
+        "scenario_prediction": 30959.93623806166,
+        "delta": 1144.339453690467,
+        "actual_load": 29606.0,
+        "baseline_vs_actual_mw": 209.59678437119146,
+        "scenario_vs_actual_mw": 1353.9362380616585,
+        "scenario_vs_baseline_mw": 1144.339453690467
+      },
+      {
+        "timestamp": "2018-09-10T14:00:00Z",
+        "base_prediction": 29497.450100679085,
+        "scenario_prediction": 30595.197163651243,
+        "delta": 1097.7470629721574,
+        "actual_load": 29332.0,
+        "baseline_vs_actual_mw": 165.45010067908515,
+        "scenario_vs_actual_mw": 1263.1971636512426,
+        "scenario_vs_baseline_mw": 1097.7470629721574
+      },
+      {
+        "timestamp": "2018-09-10T15:00:00Z",
+        "base_prediction": 29450.358030064595,
+        "scenario_prediction": 30583.55316829192,
+        "delta": 1133.1951382273255,
+        "actual_load": 29295.0,
+        "baseline_vs_actual_mw": 155.35803006459537,
+        "scenario_vs_actual_mw": 1288.5531682919209,
+        "scenario_vs_baseline_mw": 1133.1951382273255
+      },
+      {
+        "timestamp": "2018-09-10T16:00:00Z",
+        "base_prediction": 29196.87434154224,
+        "scenario_prediction": 30347.092627175523,
+        "delta": 1150.2182856332838,
+        "actual_load": 28889.0,
+        "baseline_vs_actual_mw": 307.87434154223956,
+        "scenario_vs_actual_mw": 1458.0926271755234,
+        "scenario_vs_baseline_mw": 1150.2182856332838
+      },
+      {
+        "timestamp": "2018-09-10T17:00:00Z",
+        "base_prediction": 29771.88599276893,
+        "scenario_prediction": 30974.802207807228,
+        "delta": 1202.916215038298,
+        "actual_load": 29877.0,
+        "baseline_vs_actual_mw": -105.11400723106999,
+        "scenario_vs_actual_mw": 1097.8022078072281,
+        "scenario_vs_baseline_mw": 1202.916215038298
+      },
+      {
+        "timestamp": "2018-09-10T18:00:00Z",
+        "base_prediction": 32052.30561761789,
+        "scenario_prediction": 33288.63486185901,
+        "delta": 1236.329244241122,
+        "actual_load": 32020.0,
+        "baseline_vs_actual_mw": 32.305617617890675,
+        "scenario_vs_actual_mw": 1268.6348618590127,
+        "scenario_vs_baseline_mw": 1236.329244241122
+      },
+      {
+        "timestamp": "2018-09-10T19:00:00Z",
+        "base_prediction": 31373.170490868662,
+        "scenario_prediction": 32702.103485836124,
+        "delta": 1328.9329949674611,
+        "actual_load": 31185.0,
+        "baseline_vs_actual_mw": 188.17049086866245,
+        "scenario_vs_actual_mw": 1517.1034858361236,
+        "scenario_vs_baseline_mw": 1328.9329949674611
+      },
+      {
+        "timestamp": "2018-09-10T20:00:00Z",
+        "base_prediction": 28543.24332365856,
+        "scenario_prediction": 29680.512121926105,
+        "delta": 1137.2687982675452,
+        "actual_load": 28374.0,
+        "baseline_vs_actual_mw": 169.24332365856026,
+        "scenario_vs_actual_mw": 1306.5121219261055,
+        "scenario_vs_baseline_mw": 1137.2687982675452
+      },
+      {
+        "timestamp": "2018-09-10T21:00:00Z",
+        "base_prediction": 26111.644490964773,
+        "scenario_prediction": 27280.14613805327,
+        "delta": 1168.5016470884984,
+        "actual_load": 25963.0,
+        "baseline_vs_actual_mw": 148.64449096477256,
+        "scenario_vs_actual_mw": 1317.146138053271,
+        "scenario_vs_baseline_mw": 1168.5016470884984
+      },
+      {
+        "timestamp": "2018-09-10T22:00:00Z",
+        "base_prediction": 26623.60420582846,
+        "scenario_prediction": 27717.18408842779,
+        "delta": 1093.5798825993334,
+        "actual_load": 26988.0,
+        "baseline_vs_actual_mw": -364.39579417154164,
+        "scenario_vs_actual_mw": 729.1840884277917,
+        "scenario_vs_baseline_mw": 1093.5798825993334
+      },
+      {
+        "timestamp": "2018-09-10T23:00:00Z",
+        "base_prediction": 25056.41403416027,
+        "scenario_prediction": 26194.137963376335,
+        "delta": 1137.7239292160666,
+        "actual_load": 25419.0,
+        "baseline_vs_actual_mw": -362.5859658397312,
+        "scenario_vs_actual_mw": 775.1379633763354,
+        "scenario_vs_baseline_mw": 1137.7239292160666
+      },
+      {
+        "timestamp": "2018-09-11T00:00:00Z",
+        "base_prediction": 23857.739427452936,
+        "scenario_prediction": 25026.266419195,
+        "delta": 1168.5269917420628,
+        "actual_load": 24266.0,
+        "baseline_vs_actual_mw": -408.26057254706393,
+        "scenario_vs_actual_mw": 760.2664191949989,
+        "scenario_vs_baseline_mw": 1168.5269917420628
+      },
+      {
+        "timestamp": "2018-09-11T01:00:00Z",
+        "base_prediction": 23462.510270363702,
+        "scenario_prediction": 24676.154480687594,
+        "delta": 1213.6442103238915,
+        "actual_load": 23774.0,
+        "baseline_vs_actual_mw": -311.48972963629785,
+        "scenario_vs_actual_mw": 902.1544806875936,
+        "scenario_vs_baseline_mw": 1213.6442103238915
+      },
+      {
+        "timestamp": "2018-09-11T02:00:00Z",
+        "base_prediction": 23326.099820558997,
+        "scenario_prediction": 24490.44030524225,
+        "delta": 1164.3404846832527,
+        "actual_load": 23849.0,
+        "baseline_vs_actual_mw": -522.9001794410033,
+        "scenario_vs_actual_mw": 641.4403052422495,
+        "scenario_vs_baseline_mw": 1164.3404846832527
+      },
+      {
+        "timestamp": "2018-09-11T03:00:00Z",
+        "base_prediction": 23829.864935549802,
+        "scenario_prediction": 25014.67844462315,
+        "delta": 1184.8135090733485,
+        "actual_load": 24386.0,
+        "baseline_vs_actual_mw": -556.1350644501981,
+        "scenario_vs_actual_mw": 628.6784446231504,
+        "scenario_vs_baseline_mw": 1184.8135090733485
+      },
+      {
+        "timestamp": "2018-09-11T04:00:00Z",
+        "base_prediction": 25990.03666009851,
+        "scenario_prediction": 27233.376292043642,
+        "delta": 1243.3396319451313,
+        "actual_load": 26777.0,
+        "baseline_vs_actual_mw": -786.9633399014892,
+        "scenario_vs_actual_mw": 456.376292043642,
+        "scenario_vs_baseline_mw": 1243.3396319451313
+      },
+      {
+        "timestamp": "2018-09-11T05:00:00Z",
+        "base_prediction": 29580.82526919461,
+        "scenario_prediction": 30820.345163014368,
+        "delta": 1239.5198938197573,
+        "actual_load": 30333.0,
+        "baseline_vs_actual_mw": -752.1747308053891,
+        "scenario_vs_actual_mw": 487.34516301436815,
+        "scenario_vs_baseline_mw": 1239.5198938197573
+      },
+      {
+        "timestamp": "2018-09-11T06:00:00Z",
+        "base_prediction": 31827.709999631843,
+        "scenario_prediction": 32768.19330028723,
+        "delta": 940.483300655389,
+        "actual_load": 32222.0,
+        "baseline_vs_actual_mw": -394.29000036815705,
+        "scenario_vs_actual_mw": 546.193300287232,
+        "scenario_vs_baseline_mw": 940.483300655389
+      },
+      {
+        "timestamp": "2018-09-11T07:00:00Z",
+        "base_prediction": 32793.12352307325,
+        "scenario_prediction": 33811.09017496645,
+        "delta": 1017.966651893199,
+        "actual_load": 33228.0,
+        "baseline_vs_actual_mw": -434.8764769267509,
+        "scenario_vs_actual_mw": 583.0901749664481,
+        "scenario_vs_baseline_mw": 1017.966651893199
+      },
+      {
+        "timestamp": "2018-09-11T08:00:00Z",
+        "base_prediction": 33359.44555889726,
+        "scenario_prediction": 34442.93993649915,
+        "delta": 1083.4943776018845,
+        "actual_load": 33716.0,
+        "baseline_vs_actual_mw": -356.55444110273675,
+        "scenario_vs_actual_mw": 726.9399364991477,
+        "scenario_vs_baseline_mw": 1083.4943776018845
+      },
+      {
+        "timestamp": "2018-09-11T09:00:00Z",
+        "base_prediction": 33298.57738819482,
+        "scenario_prediction": 34514.19244899808,
+        "delta": 1215.6150608032622,
+        "actual_load": 33491.0,
+        "baseline_vs_actual_mw": -192.42261180518108,
+        "scenario_vs_actual_mw": 1023.1924489980811,
+        "scenario_vs_baseline_mw": 1215.6150608032622
+      },
+      {
+        "timestamp": "2018-09-11T10:00:00Z",
+        "base_prediction": 33183.115948955296,
+        "scenario_prediction": 34328.21550497965,
+        "delta": 1145.0995560243537,
+        "actual_load": 33461.0,
+        "baseline_vs_actual_mw": -277.8840510447044,
+        "scenario_vs_actual_mw": 867.2155049796493,
+        "scenario_vs_baseline_mw": 1145.0995560243537
+      },
+      {
+        "timestamp": "2018-09-11T11:00:00Z",
+        "base_prediction": 32914.1190380073,
+        "scenario_prediction": 34054.01060688574,
+        "delta": 1139.89156887844,
+        "actual_load": 33324.0,
+        "baseline_vs_actual_mw": -409.88096199269785,
+        "scenario_vs_actual_mw": 730.0106068857422,
+        "scenario_vs_baseline_mw": 1139.89156887844
+      },
+      {
+        "timestamp": "2018-09-11T12:00:00Z",
+        "base_prediction": 31903.868583125564,
+        "scenario_prediction": 33271.497168684946,
+        "delta": 1367.6285855593815,
+        "actual_load": 32381.0,
+        "baseline_vs_actual_mw": -477.1314168744357,
+        "scenario_vs_actual_mw": 890.4971686849458,
+        "scenario_vs_baseline_mw": 1367.6285855593815
+      },
+      {
+        "timestamp": "2018-09-11T13:00:00Z",
+        "base_prediction": 31220.238306347397,
+        "scenario_prediction": 32388.536944645417,
+        "delta": 1168.2986382980198,
+        "actual_load": 31624.0,
+        "baseline_vs_actual_mw": -403.76169365260284,
+        "scenario_vs_actual_mw": 764.536944645417,
+        "scenario_vs_baseline_mw": 1168.2986382980198
+      },
+      {
+        "timestamp": "2018-09-11T14:00:00Z",
+        "base_prediction": 30831.927348991547,
+        "scenario_prediction": 31984.53185724732,
+        "delta": 1152.604508255772,
+        "actual_load": 31245.0,
+        "baseline_vs_actual_mw": -413.07265100845325,
+        "scenario_vs_actual_mw": 739.5318572473188,
+        "scenario_vs_baseline_mw": 1152.604508255772
+      },
+      {
+        "timestamp": "2018-09-11T15:00:00Z",
+        "base_prediction": 31138.55937525418,
+        "scenario_prediction": 32227.81711161704,
+        "delta": 1089.2577363628625,
+        "actual_load": 31587.0,
+        "baseline_vs_actual_mw": -448.44062474582097,
+        "scenario_vs_actual_mw": 640.8171116170415,
+        "scenario_vs_baseline_mw": 1089.2577363628625
+      },
+      {
+        "timestamp": "2018-09-11T16:00:00Z",
+        "base_prediction": 32737.143686398762,
+        "scenario_prediction": 34038.21955920253,
+        "delta": 1301.075872803769,
+        "actual_load": 33608.0,
+        "baseline_vs_actual_mw": -870.8563136012381,
+        "scenario_vs_actual_mw": 430.21955920253095,
+        "scenario_vs_baseline_mw": 1301.075872803769
+      },
+      {
+        "timestamp": "2018-09-11T17:00:00Z",
+        "base_prediction": 34038.697177038666,
+        "scenario_prediction": 35263.98310943756,
+        "delta": 1225.285932398896,
+        "actual_load": 34001.0,
+        "baseline_vs_actual_mw": 37.69717703866627,
+        "scenario_vs_actual_mw": 1262.9831094375622,
+        "scenario_vs_baseline_mw": 1225.285932398896
+      },
+      {
+        "timestamp": "2018-09-11T18:00:00Z",
+        "base_prediction": 33786.24445462086,
+        "scenario_prediction": 35092.86161497191,
+        "delta": 1306.617160351052,
+        "actual_load": 33905.0,
+        "baseline_vs_actual_mw": -118.75554537914286,
+        "scenario_vs_actual_mw": 1187.8616149719091,
+        "scenario_vs_baseline_mw": 1306.617160351052
+      },
+      {
+        "timestamp": "2018-09-11T19:00:00Z",
+        "base_prediction": 32841.53590610045,
+        "scenario_prediction": 33999.490812575124,
+        "delta": 1157.9549064746752,
+        "actual_load": 33009.0,
+        "baseline_vs_actual_mw": -167.4640938995508,
+        "scenario_vs_actual_mw": 990.4908125751244,
+        "scenario_vs_baseline_mw": 1157.9549064746752
+      },
+      {
+        "timestamp": "2018-09-11T20:00:00Z",
+        "base_prediction": 30645.266987433773,
+        "scenario_prediction": 31878.660131025397,
+        "delta": 1233.3931435916238,
+        "actual_load": 30869.0,
+        "baseline_vs_actual_mw": -223.73301256622653,
+        "scenario_vs_actual_mw": 1009.6601310253973,
+        "scenario_vs_baseline_mw": 1233.3931435916238
+      },
+      {
+        "timestamp": "2018-09-11T21:00:00Z",
+        "base_prediction": 28312.618939956985,
+        "scenario_prediction": 29515.290756897983,
+        "delta": 1202.6718169409978,
+        "actual_load": 28717.0,
+        "baseline_vs_actual_mw": -404.38106004301517,
+        "scenario_vs_actual_mw": 798.2907568979826,
+        "scenario_vs_baseline_mw": 1202.6718169409978
+      },
+      {
+        "timestamp": "2018-09-11T22:00:00Z",
+        "base_prediction": 25431.200592460544,
+        "scenario_prediction": 26639.43985430776,
+        "delta": 1208.239261847215,
+        "actual_load": 25030.0,
+        "baseline_vs_actual_mw": 401.2005924605437,
+        "scenario_vs_actual_mw": 1609.4398543077587,
+        "scenario_vs_baseline_mw": 1208.239261847215
+      },
+      {
+        "timestamp": "2018-09-11T23:00:00Z",
+        "base_prediction": 23472.308762826397,
+        "scenario_prediction": 24696.101996781035,
+        "delta": 1223.7932339546387,
+        "actual_load": 23204.0,
+        "baseline_vs_actual_mw": 268.30876282639656,
+        "scenario_vs_actual_mw": 1492.1019967810353,
+        "scenario_vs_baseline_mw": 1223.7932339546387
+      },
+      {
+        "timestamp": "2018-09-12T00:00:00Z",
+        "base_prediction": 22137.576706404416,
+        "scenario_prediction": 23310.718564546125,
+        "delta": 1173.1418581417092,
+        "actual_load": 21933.0,
+        "baseline_vs_actual_mw": 204.57670640441575,
+        "scenario_vs_actual_mw": 1377.718564546125,
+        "scenario_vs_baseline_mw": 1173.1418581417092
+      },
+      {
+        "timestamp": "2018-09-12T01:00:00Z",
+        "base_prediction": 21331.980766702683,
+        "scenario_prediction": 22535.50892701518,
+        "delta": 1203.5281603124968,
+        "actual_load": 21229.0,
+        "baseline_vs_actual_mw": 102.98076670268347,
+        "scenario_vs_actual_mw": 1306.5089270151802,
+        "scenario_vs_baseline_mw": 1203.5281603124968
+      },
+      {
+        "timestamp": "2018-09-12T02:00:00Z",
+        "base_prediction": 20915.00564772056,
+        "scenario_prediction": 22125.517915384564,
+        "delta": 1210.5122676640021,
+        "actual_load": 20928.0,
+        "baseline_vs_actual_mw": -12.994352279438317,
+        "scenario_vs_actual_mw": 1197.5179153845638,
+        "scenario_vs_baseline_mw": 1210.5122676640021
+      },
+      {
+        "timestamp": "2018-09-12T03:00:00Z",
+        "base_prediction": 21022.754477552826,
+        "scenario_prediction": 22200.703143491122,
+        "delta": 1177.9486659382965,
+        "actual_load": 20975.0,
+        "baseline_vs_actual_mw": 47.75447755282585,
+        "scenario_vs_actual_mw": 1225.7031434911223,
+        "scenario_vs_baseline_mw": 1177.9486659382965
+      },
+      {
+        "timestamp": "2018-09-12T04:00:00Z",
+        "base_prediction": 21608.161258354998,
+        "scenario_prediction": 22606.777191324876,
+        "delta": 998.6159329698785,
+        "actual_load": 21306.0,
+        "baseline_vs_actual_mw": 302.1612583549977,
+        "scenario_vs_actual_mw": 1300.7771913248762,
+        "scenario_vs_baseline_mw": 998.6159329698785
+      },
+      {
+        "timestamp": "2018-09-12T05:00:00Z",
+        "base_prediction": 22555.676955220162,
+        "scenario_prediction": 23832.17344992763,
+        "delta": 1276.4964947074695,
+        "actual_load": 22116.0,
+        "baseline_vs_actual_mw": 439.6769552201622,
+        "scenario_vs_actual_mw": 1716.1734499276317,
+        "scenario_vs_baseline_mw": 1276.4964947074695
+      },
+      {
+        "timestamp": "2018-09-12T06:00:00Z",
+        "base_prediction": 23314.354670005316,
+        "scenario_prediction": 24502.237345636004,
+        "delta": 1187.882675630688,
+        "actual_load": 22798.0,
+        "baseline_vs_actual_mw": 516.3546700053157,
+        "scenario_vs_actual_mw": 1704.2373456360037,
+        "scenario_vs_baseline_mw": 1187.882675630688
+      },
+      {
+        "timestamp": "2018-09-12T07:00:00Z",
+        "base_prediction": 25179.67889937602,
+        "scenario_prediction": 26364.031284607663,
+        "delta": 1184.352385231643,
+        "actual_load": 24632.0,
+        "baseline_vs_actual_mw": 547.6788993760201,
+        "scenario_vs_actual_mw": 1732.031284607663,
+        "scenario_vs_baseline_mw": 1184.352385231643
+      },
+      {
+        "timestamp": "2018-09-12T08:00:00Z",
+        "base_prediction": 26752.171824890353,
+        "scenario_prediction": 27989.30947016403,
+        "delta": 1237.1376452736768,
+        "actual_load": 26343.0,
+        "baseline_vs_actual_mw": 409.1718248903526,
+        "scenario_vs_actual_mw": 1646.3094701640293,
+        "scenario_vs_baseline_mw": 1237.1376452736768
+      },
+      {
+        "timestamp": "2018-09-12T09:00:00Z",
+        "base_prediction": 27276.94712832369,
+        "scenario_prediction": 28446.938381458956,
+        "delta": 1169.9912531352675,
+        "actual_load": 26939.0,
+        "baseline_vs_actual_mw": 337.94712832368896,
+        "scenario_vs_actual_mw": 1507.9383814589564,
+        "scenario_vs_baseline_mw": 1169.9912531352675
+      },
+      {
+        "timestamp": "2018-09-12T10:00:00Z",
+        "base_prediction": 26961.71946398781,
+        "scenario_prediction": 28191.018490287715,
+        "delta": 1229.2990262999047,
+        "actual_load": 26719.0,
+        "baseline_vs_actual_mw": 242.71946398781074,
+        "scenario_vs_actual_mw": 1472.0184902877154,
+        "scenario_vs_baseline_mw": 1229.2990262999047
+      },
+      {
+        "timestamp": "2018-09-12T11:00:00Z",
+        "base_prediction": 27482.538588654163,
+        "scenario_prediction": 28643.226217146035,
+        "delta": 1160.6876284918726,
+        "actual_load": 27004.0,
+        "baseline_vs_actual_mw": 478.5385886541626,
+        "scenario_vs_actual_mw": 1639.2262171460352,
+        "scenario_vs_baseline_mw": 1160.6876284918726
+      },
+      {
+        "timestamp": "2018-09-12T12:00:00Z",
+        "base_prediction": 27184.560982997253,
+        "scenario_prediction": 28406.92676819106,
+        "delta": 1222.3657851938078,
+        "actual_load": 26961.0,
+        "baseline_vs_actual_mw": 223.56098299725272,
+        "scenario_vs_actual_mw": 1445.9267681910605,
+        "scenario_vs_baseline_mw": 1222.3657851938078
+      },
+      {
+        "timestamp": "2018-09-12T13:00:00Z",
+        "base_prediction": 26234.3034781656,
+        "scenario_prediction": 27491.530886092947,
+        "delta": 1257.2274079273484,
+        "actual_load": 25929.0,
+        "baseline_vs_actual_mw": 305.3034781655988,
+        "scenario_vs_actual_mw": 1562.5308860929472,
+        "scenario_vs_baseline_mw": 1257.2274079273484
+      },
+      {
+        "timestamp": "2018-09-12T14:00:00Z",
+        "base_prediction": 25495.342201414514,
+        "scenario_prediction": 26795.652900604833,
+        "delta": 1300.3106991903187,
+        "actual_load": 25271.0,
+        "baseline_vs_actual_mw": 224.34220141451442,
+        "scenario_vs_actual_mw": 1524.6529006048331,
+        "scenario_vs_baseline_mw": 1300.3106991903187
+      },
+      {
+        "timestamp": "2018-09-12T15:00:00Z",
+        "base_prediction": 26016.33244138316,
+        "scenario_prediction": 27212.776931764227,
+        "delta": 1196.4444903810654,
+        "actual_load": 25716.0,
+        "baseline_vs_actual_mw": 300.3324413831615,
+        "scenario_vs_actual_mw": 1496.776931764227,
+        "scenario_vs_baseline_mw": 1196.4444903810654
+      },
+      {
+        "timestamp": "2018-09-12T16:00:00Z",
+        "base_prediction": 28416.658867824266,
+        "scenario_prediction": 29610.034441218257,
+        "delta": 1193.3755733939906,
+        "actual_load": 28110.0,
+        "baseline_vs_actual_mw": 306.65886782426605,
+        "scenario_vs_actual_mw": 1500.0344412182567,
+        "scenario_vs_baseline_mw": 1193.3755733939906
+      },
+      {
+        "timestamp": "2018-09-12T17:00:00Z",
+        "base_prediction": 29658.407872759668,
+        "scenario_prediction": 30741.29189260105,
+        "delta": 1082.8840198413818,
+        "actual_load": 29330.0,
+        "baseline_vs_actual_mw": 328.40787275966795,
+        "scenario_vs_actual_mw": 1411.2918926010498,
+        "scenario_vs_baseline_mw": 1082.8840198413818
+      },
+      {
+        "timestamp": "2018-09-12T18:00:00Z",
+        "base_prediction": 30592.26092718116,
+        "scenario_prediction": 31660.091804810898,
+        "delta": 1067.830877629738,
+        "actual_load": 30626.0,
+        "baseline_vs_actual_mw": -33.739072818840214,
+        "scenario_vs_actual_mw": 1034.0918048108979,
+        "scenario_vs_baseline_mw": 1067.830877629738
+      },
+      {
+        "timestamp": "2018-09-12T19:00:00Z",
+        "base_prediction": 30640.95241117698,
+        "scenario_prediction": 31863.9073809878,
+        "delta": 1222.9549698108203,
+        "actual_load": 30560.0,
+        "baseline_vs_actual_mw": 80.95241117697879,
+        "scenario_vs_actual_mw": 1303.9073809877991,
+        "scenario_vs_baseline_mw": 1222.9549698108203
+      },
+      {
+        "timestamp": "2018-09-12T20:00:00Z",
+        "base_prediction": 29446.42665307893,
+        "scenario_prediction": 30551.60306982538,
+        "delta": 1105.1764167464535,
+        "actual_load": 29309.0,
+        "baseline_vs_actual_mw": 137.4266530789282,
+        "scenario_vs_actual_mw": 1242.6030698253817,
+        "scenario_vs_baseline_mw": 1105.1764167464535
+      },
+      {
+        "timestamp": "2018-09-12T21:00:00Z",
+        "base_prediction": 26945.38700180163,
+        "scenario_prediction": 28250.3343213983,
+        "delta": 1304.9473195966675,
+        "actual_load": 27139.0,
+        "baseline_vs_actual_mw": -193.6129981983686,
+        "scenario_vs_actual_mw": 1111.334321398299,
+        "scenario_vs_baseline_mw": 1304.9473195966675
+      },
+      {
+        "timestamp": "2018-09-12T22:00:00Z",
+        "base_prediction": 26691.906494534804,
+        "scenario_prediction": 27911.80233338191,
+        "delta": 1219.8958388471074,
+        "actual_load": 27069.0,
+        "baseline_vs_actual_mw": -377.09350546519636,
+        "scenario_vs_actual_mw": 842.802333381911,
+        "scenario_vs_baseline_mw": 1219.8958388471074
+      },
+      {
+        "timestamp": "2018-09-12T23:00:00Z",
+        "base_prediction": 25427.071474385528,
+        "scenario_prediction": 26733.638031308892,
+        "delta": 1306.5665569233643,
+        "actual_load": 25692.0,
+        "baseline_vs_actual_mw": -264.92852561447216,
+        "scenario_vs_actual_mw": 1041.638031308892,
+        "scenario_vs_baseline_mw": 1306.5665569233643
+      },
+      {
+        "timestamp": "2018-09-13T00:00:00Z",
+        "base_prediction": 24482.682208924754,
+        "scenario_prediction": 25756.757828907652,
+        "delta": 1274.0756199828975,
+        "actual_load": 24679.0,
+        "baseline_vs_actual_mw": -196.31779107524562,
+        "scenario_vs_actual_mw": 1077.7578289076519,
+        "scenario_vs_baseline_mw": 1274.0756199828975
+      },
+      {
+        "timestamp": "2018-09-13T01:00:00Z",
+        "base_prediction": 24311.12739727219,
+        "scenario_prediction": 25356.809558446672,
+        "delta": 1045.6821611744817,
+        "actual_load": 24250.0,
+        "baseline_vs_actual_mw": 61.12739727219014,
+        "scenario_vs_actual_mw": 1106.8095584466719,
+        "scenario_vs_baseline_mw": 1045.6821611744817
+      },
+      {
+        "timestamp": "2018-09-13T02:00:00Z",
+        "base_prediction": 24074.605383169906,
+        "scenario_prediction": 25300.15353497489,
+        "delta": 1225.548151804982,
+        "actual_load": 24089.0,
+        "baseline_vs_actual_mw": -14.394616830093582,
+        "scenario_vs_actual_mw": 1211.1535349748883,
+        "scenario_vs_baseline_mw": 1225.548151804982
+      },
+      {
+        "timestamp": "2018-09-13T03:00:00Z",
+        "base_prediction": 24416.91652072559,
+        "scenario_prediction": 25616.906396398463,
+        "delta": 1199.9898756728726,
+        "actual_load": 24354.0,
+        "baseline_vs_actual_mw": 62.91652072559009,
+        "scenario_vs_actual_mw": 1262.9063963984627,
+        "scenario_vs_baseline_mw": 1199.9898756728726
+      },
+      {
+        "timestamp": "2018-09-13T04:00:00Z",
+        "base_prediction": 26399.390379811033,
+        "scenario_prediction": 27596.220053505218,
+        "delta": 1196.8296736941847,
+        "actual_load": 26304.0,
+        "baseline_vs_actual_mw": 95.3903798110332,
+        "scenario_vs_actual_mw": 1292.220053505218,
+        "scenario_vs_baseline_mw": 1196.8296736941847
+      },
+      {
+        "timestamp": "2018-09-13T05:00:00Z",
+        "base_prediction": 29392.69244332904,
+        "scenario_prediction": 30527.045524403657,
+        "delta": 1134.353081074616,
+        "actual_load": 29392.0,
+        "baseline_vs_actual_mw": 0.6924433290405432,
+        "scenario_vs_actual_mw": 1135.0455244036566,
+        "scenario_vs_baseline_mw": 1134.353081074616
+      },
+      {
+        "timestamp": "2018-09-13T06:00:00Z",
+        "base_prediction": 31169.436188520092,
+        "scenario_prediction": 32165.674712303702,
+        "delta": 996.2385237836097,
+        "actual_load": 31119.0,
+        "baseline_vs_actual_mw": 50.4361885200924,
+        "scenario_vs_actual_mw": 1046.674712303702,
+        "scenario_vs_baseline_mw": 996.2385237836097
+      },
+      {
+        "timestamp": "2018-09-13T07:00:00Z",
+        "base_prediction": 32458.44904668906,
+        "scenario_prediction": 33632.10298000459,
+        "delta": 1173.653933315527,
+        "actual_load": 32563.0,
+        "baseline_vs_actual_mw": -104.5509533109398,
+        "scenario_vs_actual_mw": 1069.1029800045872,
+        "scenario_vs_baseline_mw": 1173.653933315527
+      },
+      {
+        "timestamp": "2018-09-13T08:00:00Z",
+        "base_prediction": 33413.51530968391,
+        "scenario_prediction": 34652.3125029511,
+        "delta": 1238.7971932671862,
+        "actual_load": 33541.0,
+        "baseline_vs_actual_mw": -127.48469031608693,
+        "scenario_vs_actual_mw": 1111.3125029510993,
+        "scenario_vs_baseline_mw": 1238.7971932671862
+      },
+      {
+        "timestamp": "2018-09-13T09:00:00Z",
+        "base_prediction": 34303.19593865277,
+        "scenario_prediction": 35560.67896647868,
+        "delta": 1257.4830278259105,
+        "actual_load": 34307.0,
+        "baseline_vs_actual_mw": -3.8040613472330733,
+        "scenario_vs_actual_mw": 1253.6789664786775,
+        "scenario_vs_baseline_mw": 1257.4830278259105
+      },
+      {
+        "timestamp": "2018-09-13T10:00:00Z",
+        "base_prediction": 35150.33945550564,
+        "scenario_prediction": 36148.04327932448,
+        "delta": 997.703823818847,
+        "actual_load": 35196.0,
+        "baseline_vs_actual_mw": -45.66054449436342,
+        "scenario_vs_actual_mw": 952.0432793244836,
+        "scenario_vs_baseline_mw": 997.703823818847
+      },
+      {
+        "timestamp": "2018-09-13T11:00:00Z",
+        "base_prediction": 35598.4544753542,
+        "scenario_prediction": 36757.45715518728,
+        "delta": 1159.00267983308,
+        "actual_load": 35567.0,
+        "baseline_vs_actual_mw": 31.45447535419953,
+        "scenario_vs_actual_mw": 1190.4571551872796,
+        "scenario_vs_baseline_mw": 1159.00267983308
+      },
+      {
+        "timestamp": "2018-09-13T12:00:00Z",
+        "base_prediction": 34864.8247297279,
+        "scenario_prediction": 36338.47110876526,
+        "delta": 1473.64637903736,
+        "actual_load": 34743.0,
+        "baseline_vs_actual_mw": 121.82472972790129,
+        "scenario_vs_actual_mw": 1595.4711087652613,
+        "scenario_vs_baseline_mw": 1473.64637903736
+      },
+      {
+        "timestamp": "2018-09-13T13:00:00Z",
+        "base_prediction": 34404.447258929715,
+        "scenario_prediction": 35615.196350754806,
+        "delta": 1210.7490918250915,
+        "actual_load": 34343.0,
+        "baseline_vs_actual_mw": 61.447258929714735,
+        "scenario_vs_actual_mw": 1272.1963507548062,
+        "scenario_vs_baseline_mw": 1210.7490918250915
+      },
+      {
+        "timestamp": "2018-09-13T14:00:00Z",
+        "base_prediction": 34337.300626217824,
+        "scenario_prediction": 35506.97849332695,
+        "delta": 1169.6778671091233,
+        "actual_load": 34414.0,
+        "baseline_vs_actual_mw": -76.69937378217583,
+        "scenario_vs_actual_mw": 1092.9784933269475,
+        "scenario_vs_baseline_mw": 1169.6778671091233
+      },
+      {
+        "timestamp": "2018-09-13T15:00:00Z",
+        "base_prediction": 34118.96053901687,
+        "scenario_prediction": 35214.239437283686,
+        "delta": 1095.2788982668135,
+        "actual_load": 34431.0,
+        "baseline_vs_actual_mw": -312.03946098312736,
+        "scenario_vs_actual_mw": 783.2394372836861,
+        "scenario_vs_baseline_mw": 1095.2788982668135
+      },
+      {
+        "timestamp": "2018-09-13T16:00:00Z",
+        "base_prediction": 33560.65101389699,
+        "scenario_prediction": 34735.81136400494,
+        "delta": 1175.1603501079517,
+        "actual_load": 33843.0,
+        "baseline_vs_actual_mw": -282.34898610301025,
+        "scenario_vs_actual_mw": 892.8113640049414,
+        "scenario_vs_baseline_mw": 1175.1603501079517
+      },
+      {
+        "timestamp": "2018-09-13T17:00:00Z",
+        "base_prediction": 33181.86656563846,
+        "scenario_prediction": 34280.99727099253,
+        "delta": 1099.1307053540659,
+        "actual_load": 33250.0,
+        "baseline_vs_actual_mw": -68.1334343615381,
+        "scenario_vs_actual_mw": 1030.9972709925278,
+        "scenario_vs_baseline_mw": 1099.1307053540659
+      },
+      {
+        "timestamp": "2018-09-13T18:00:00Z",
+        "base_prediction": 33708.21002335151,
+        "scenario_prediction": 34825.193035163924,
+        "delta": 1116.9830118124155,
+        "actual_load": 34010.0,
+        "baseline_vs_actual_mw": -301.7899766484916,
+        "scenario_vs_actual_mw": 815.1930351639239,
+        "scenario_vs_baseline_mw": 1116.9830118124155
+      },
+      {
+        "timestamp": "2018-09-13T19:00:00Z",
+        "base_prediction": 33999.65646320813,
+        "scenario_prediction": 35291.42878991525,
+        "delta": 1291.7723267071196,
+        "actual_load": 34176.0,
+        "baseline_vs_actual_mw": -176.34353679187188,
+        "scenario_vs_actual_mw": 1115.4287899152478,
+        "scenario_vs_baseline_mw": 1291.7723267071196
+      },
+      {
+        "timestamp": "2018-09-13T20:00:00Z",
+        "base_prediction": 31516.96368684916,
+        "scenario_prediction": 32504.83123237959,
+        "delta": 987.8675455304292,
+        "actual_load": 31216.0,
+        "baseline_vs_actual_mw": 300.9636868491616,
+        "scenario_vs_actual_mw": 1288.8312323795908,
+        "scenario_vs_baseline_mw": 987.8675455304292
+      },
+      {
+        "timestamp": "2018-09-13T21:00:00Z",
+        "base_prediction": 28516.725595846303,
+        "scenario_prediction": 29682.112512808995,
+        "delta": 1165.3869169626923,
+        "actual_load": 28775.0,
+        "baseline_vs_actual_mw": -258.2744041536971,
+        "scenario_vs_actual_mw": 907.1125128089952,
+        "scenario_vs_baseline_mw": 1165.3869169626923
+      },
+      {
+        "timestamp": "2018-09-13T22:00:00Z",
+        "base_prediction": 27110.148049356034,
+        "scenario_prediction": 28179.077248491325,
+        "delta": 1068.9291991352911,
+        "actual_load": 27319.0,
+        "baseline_vs_actual_mw": -208.85195064396612,
+        "scenario_vs_actual_mw": 860.077248491325,
+        "scenario_vs_baseline_mw": 1068.9291991352911
+      },
+      {
+        "timestamp": "2018-09-13T23:00:00Z",
+        "base_prediction": 25633.673220449524,
+        "scenario_prediction": 26816.564003023366,
+        "delta": 1182.8907825738424,
+        "actual_load": 25950.0,
+        "baseline_vs_actual_mw": -316.3267795504762,
+        "scenario_vs_actual_mw": 866.5640030233662,
+        "scenario_vs_baseline_mw": 1182.8907825738424
+      },
+      {
+        "timestamp": "2018-09-14T00:00:00Z",
+        "base_prediction": 24695.350898075194,
+        "scenario_prediction": 25891.60970870222,
+        "delta": 1196.2588106270268,
+        "actual_load": 24949.0,
+        "baseline_vs_actual_mw": -253.64910192480602,
+        "scenario_vs_actual_mw": 942.6097087022208,
+        "scenario_vs_baseline_mw": 1196.2588106270268
+      },
+      {
+        "timestamp": "2018-09-14T01:00:00Z",
+        "base_prediction": 24316.164094803808,
+        "scenario_prediction": 25430.528345691826,
+        "delta": 1114.3642508880184,
+        "actual_load": 24603.0,
+        "baseline_vs_actual_mw": -286.83590519619247,
+        "scenario_vs_actual_mw": 827.528345691826,
+        "scenario_vs_baseline_mw": 1114.3642508880184
+      },
+      {
+        "timestamp": "2018-09-14T02:00:00Z",
+        "base_prediction": 24060.84098292568,
+        "scenario_prediction": 25290.58728962192,
+        "delta": 1229.7463066962373,
+        "actual_load": 24333.0,
+        "baseline_vs_actual_mw": -272.1590170743184,
+        "scenario_vs_actual_mw": 957.5872896219189,
+        "scenario_vs_baseline_mw": 1229.7463066962373
+      },
+      {
+        "timestamp": "2018-09-14T03:00:00Z",
+        "base_prediction": 24335.128276313488,
+        "scenario_prediction": 25599.378314287595,
+        "delta": 1264.2500379741068,
+        "actual_load": 24671.0,
+        "baseline_vs_actual_mw": -335.87172368651227,
+        "scenario_vs_actual_mw": 928.3783142875945,
+        "scenario_vs_baseline_mw": 1264.2500379741068
+      },
+      {
+        "timestamp": "2018-09-14T04:00:00Z",
+        "base_prediction": 26386.610233235293,
+        "scenario_prediction": 27548.78100077132,
+        "delta": 1162.1707675360267,
+        "actual_load": 26691.0,
+        "baseline_vs_actual_mw": -304.389766764707,
+        "scenario_vs_actual_mw": 857.7810007713197,
+        "scenario_vs_baseline_mw": 1162.1707675360267
+      },
+      {
+        "timestamp": "2018-09-14T05:00:00Z",
+        "base_prediction": 29379.285106072228,
+        "scenario_prediction": 30406.81770873399,
+        "delta": 1027.5326026617622,
+        "actual_load": 29643.0,
+        "baseline_vs_actual_mw": -263.7148939277722,
+        "scenario_vs_actual_mw": 763.81770873399,
+        "scenario_vs_baseline_mw": 1027.5326026617622
+      },
+      {
+        "timestamp": "2018-09-14T06:00:00Z",
+        "base_prediction": 31182.963184813547,
+        "scenario_prediction": 32161.4233620426,
+        "delta": 978.4601772290516,
+        "actual_load": 31117.0,
+        "baseline_vs_actual_mw": 65.96318481354683,
+        "scenario_vs_actual_mw": 1044.4233620425985,
+        "scenario_vs_baseline_mw": 978.4601772290516
+      },
+      {
+        "timestamp": "2018-09-14T07:00:00Z",
+        "base_prediction": 32396.739852055536,
+        "scenario_prediction": 33580.14901297272,
+        "delta": 1183.409160917181,
+        "actual_load": 32566.0,
+        "baseline_vs_actual_mw": -169.26014794446382,
+        "scenario_vs_actual_mw": 1014.1490129727172,
+        "scenario_vs_baseline_mw": 1183.409160917181
+      },
+      {
+        "timestamp": "2018-09-14T08:00:00Z",
+        "base_prediction": 33584.29444621677,
+        "scenario_prediction": 34623.39862023766,
+        "delta": 1039.1041740208893,
+        "actual_load": 33649.0,
+        "baseline_vs_actual_mw": -64.70555378322751,
+        "scenario_vs_actual_mw": 974.3986202376618,
+        "scenario_vs_baseline_mw": 1039.1041740208893
+      },
+      {
+        "timestamp": "2018-09-14T09:00:00Z",
+        "base_prediction": 34266.70132355857,
+        "scenario_prediction": 35583.62397403956,
+        "delta": 1316.9226504809922,
+        "actual_load": 34395.0,
+        "baseline_vs_actual_mw": -128.29867644143087,
+        "scenario_vs_actual_mw": 1188.6239740395613,
+        "scenario_vs_baseline_mw": 1316.9226504809922
+      },
+      {
+        "timestamp": "2018-09-14T10:00:00Z",
+        "base_prediction": 34943.70355004619,
+        "scenario_prediction": 36044.59292343486,
+        "delta": 1100.8893733886653,
+        "actual_load": 35271.0,
+        "baseline_vs_actual_mw": -327.2964499538066,
+        "scenario_vs_actual_mw": 773.5929234348587,
+        "scenario_vs_baseline_mw": 1100.8893733886653
+      },
+      {
+        "timestamp": "2018-09-14T11:00:00Z",
+        "base_prediction": 35272.13857655943,
+        "scenario_prediction": 36465.944412717545,
+        "delta": 1193.8058361581134,
+        "actual_load": 35585.0,
+        "baseline_vs_actual_mw": -312.8614234405686,
+        "scenario_vs_actual_mw": 880.9444127175448,
+        "scenario_vs_baseline_mw": 1193.8058361581134
+      },
+      {
+        "timestamp": "2018-09-14T12:00:00Z",
+        "base_prediction": 34565.505934203,
+        "scenario_prediction": 35895.13710189214,
+        "delta": 1329.6311676891419,
+        "actual_load": 34693.0,
+        "baseline_vs_actual_mw": -127.49406579700008,
+        "scenario_vs_actual_mw": 1202.1371018921418,
+        "scenario_vs_baseline_mw": 1329.6311676891419
+      },
+      {
+        "timestamp": "2018-09-14T13:00:00Z",
+        "base_prediction": 33838.732635878245,
+        "scenario_prediction": 35076.79678149608,
+        "delta": 1238.0641456178346,
+        "actual_load": 33912.0,
+        "baseline_vs_actual_mw": -73.26736412175524,
+        "scenario_vs_actual_mw": 1164.7967814960793,
+        "scenario_vs_baseline_mw": 1238.0641456178346
+      },
+      {
+        "timestamp": "2018-09-14T14:00:00Z",
+        "base_prediction": 33627.658486979984,
+        "scenario_prediction": 34757.08598501842,
+        "delta": 1129.4274980384362,
+        "actual_load": 33615.0,
+        "baseline_vs_actual_mw": 12.658486979984445,
+        "scenario_vs_actual_mw": 1142.0859850184206,
+        "scenario_vs_baseline_mw": 1129.4274980384362
+      },
+      {
+        "timestamp": "2018-09-14T15:00:00Z",
+        "base_prediction": 33408.65427202631,
+        "scenario_prediction": 34656.71143081192,
+        "delta": 1248.0571587856102,
+        "actual_load": 33462.0,
+        "baseline_vs_actual_mw": -53.34572797369037,
+        "scenario_vs_actual_mw": 1194.7114308119199,
+        "scenario_vs_baseline_mw": 1248.0571587856102
+      },
+      {
+        "timestamp": "2018-09-14T16:00:00Z",
+        "base_prediction": 32781.522843953004,
+        "scenario_prediction": 33978.532351320035,
+        "delta": 1197.009507367031,
+        "actual_load": 32750.0,
+        "baseline_vs_actual_mw": 31.522843953003758,
+        "scenario_vs_actual_mw": 1228.5323513200346,
+        "scenario_vs_baseline_mw": 1197.009507367031
+      },
+      {
+        "timestamp": "2018-09-14T17:00:00Z",
+        "base_prediction": 32318.05352921907,
+        "scenario_prediction": 33643.09951076524,
+        "delta": 1325.0459815461727,
+        "actual_load": 32255.0,
+        "baseline_vs_actual_mw": 63.05352921906888,
+        "scenario_vs_actual_mw": 1388.0995107652416,
+        "scenario_vs_baseline_mw": 1325.0459815461727
+      },
+      {
+        "timestamp": "2018-09-14T18:00:00Z",
+        "base_prediction": 32910.1059111269,
+        "scenario_prediction": 34087.12675749933,
+        "delta": 1177.0208463724339,
+        "actual_load": 32894.0,
+        "baseline_vs_actual_mw": 16.105911126898718,
+        "scenario_vs_actual_mw": 1193.1267574993326,
+        "scenario_vs_baseline_mw": 1177.0208463724339
+      },
+      {
+        "timestamp": "2018-09-14T19:00:00Z",
+        "base_prediction": 32909.105873147695,
+        "scenario_prediction": 34289.55484873657,
+        "delta": 1380.4489755888717,
+        "actual_load": 32850.0,
+        "baseline_vs_actual_mw": 59.10587314769509,
+        "scenario_vs_actual_mw": 1439.5548487365668,
+        "scenario_vs_baseline_mw": 1380.4489755888717
+      },
+      {
+        "timestamp": "2018-09-14T20:00:00Z",
+        "base_prediction": 30268.343644098837,
+        "scenario_prediction": 31561.340372772043,
+        "delta": 1292.9967286732062,
+        "actual_load": 30181.0,
+        "baseline_vs_actual_mw": 87.3436440988371,
+        "scenario_vs_actual_mw": 1380.3403727720433,
+        "scenario_vs_baseline_mw": 1292.9967286732062
+      },
+      {
+        "timestamp": "2018-09-14T21:00:00Z",
+        "base_prediction": 28165.65556302142,
+        "scenario_prediction": 29372.900781395896,
+        "delta": 1207.2452183744754,
+        "actual_load": 28039.0,
+        "baseline_vs_actual_mw": 126.65556302142068,
+        "scenario_vs_actual_mw": 1333.900781395896,
+        "scenario_vs_baseline_mw": 1207.2452183744754
+      },
+      {
+        "timestamp": "2018-09-14T22:00:00Z",
+        "base_prediction": 26700.986853907918,
+        "scenario_prediction": 27902.72262154809,
+        "delta": 1201.7357676401734,
+        "actual_load": 26866.0,
+        "baseline_vs_actual_mw": -165.01314609208202,
+        "scenario_vs_actual_mw": 1036.7226215480914,
+        "scenario_vs_baseline_mw": 1201.7357676401734
+      },
+      {
+        "timestamp": "2018-09-14T23:00:00Z",
+        "base_prediction": 25526.687734497315,
+        "scenario_prediction": 26698.790704118153,
+        "delta": 1172.1029696208388,
+        "actual_load": 25563.0,
+        "baseline_vs_actual_mw": -36.31226550268548,
+        "scenario_vs_actual_mw": 1135.7907041181534,
+        "scenario_vs_baseline_mw": 1172.1029696208388
+      },
+      {
+        "timestamp": "2018-09-15T00:00:00Z",
+        "base_prediction": 24318.459450742368,
+        "scenario_prediction": 25579.338067273417,
+        "delta": 1260.8786165310485,
+        "actual_load": 24335.0,
+        "baseline_vs_actual_mw": -16.540549257631938,
+        "scenario_vs_actual_mw": 1244.3380672734165,
+        "scenario_vs_baseline_mw": 1260.8786165310485
+      },
+      {
+        "timestamp": "2018-09-15T01:00:00Z",
+        "base_prediction": 23798.210120593867,
+        "scenario_prediction": 24819.760690568106,
+        "delta": 1021.5505699742389,
+        "actual_load": 23691.0,
+        "baseline_vs_actual_mw": 107.21012059386703,
+        "scenario_vs_actual_mw": 1128.760690568106,
+        "scenario_vs_baseline_mw": 1021.5505699742389
+      },
+      {
+        "timestamp": "2018-09-15T02:00:00Z",
+        "base_prediction": 23253.022785340017,
+        "scenario_prediction": 24439.385185166233,
+        "delta": 1186.3623998262156,
+        "actual_load": 23123.0,
+        "baseline_vs_actual_mw": 130.02278534001744,
+        "scenario_vs_actual_mw": 1316.385185166233,
+        "scenario_vs_baseline_mw": 1186.3623998262156
+      },
+      {
+        "timestamp": "2018-09-15T03:00:00Z",
+        "base_prediction": 23016.72617752132,
+        "scenario_prediction": 24259.46798961939,
+        "delta": 1242.7418120980692,
+        "actual_load": 22880.0,
+        "baseline_vs_actual_mw": 136.7261775213192,
+        "scenario_vs_actual_mw": 1379.4679896193884,
+        "scenario_vs_baseline_mw": 1242.7418120980692
+      },
+      {
+        "timestamp": "2018-09-15T04:00:00Z",
+        "base_prediction": 23313.178434714908,
+        "scenario_prediction": 24506.97193682425,
+        "delta": 1193.7935021093435,
+        "actual_load": 23240.0,
+        "baseline_vs_actual_mw": 73.17843471490778,
+        "scenario_vs_actual_mw": 1266.9719368242513,
+        "scenario_vs_baseline_mw": 1193.7935021093435
+      },
+      {
+        "timestamp": "2018-09-15T05:00:00Z",
+        "base_prediction": 24333.671007629488,
+        "scenario_prediction": 25497.513807832976,
+        "delta": 1163.8428002034889,
+        "actual_load": 24062.0,
+        "baseline_vs_actual_mw": 271.6710076294876,
+        "scenario_vs_actual_mw": 1435.5138078329765,
+        "scenario_vs_baseline_mw": 1163.8428002034889
+      },
+      {
+        "timestamp": "2018-09-15T06:00:00Z",
+        "base_prediction": 25087.245684331352,
+        "scenario_prediction": 26375.553281302822,
+        "delta": 1288.30759697147,
+        "actual_load": 24844.0,
+        "baseline_vs_actual_mw": 243.2456843313521,
+        "scenario_vs_actual_mw": 1531.5532813028221,
+        "scenario_vs_baseline_mw": 1288.30759697147
+      },
+      {
+        "timestamp": "2018-09-15T07:00:00Z",
+        "base_prediction": 27182.461916163153,
+        "scenario_prediction": 28199.98377298404,
+        "delta": 1017.5218568208875,
+        "actual_load": 27171.0,
+        "baseline_vs_actual_mw": 11.461916163152637,
+        "scenario_vs_actual_mw": 1028.9837729840401,
+        "scenario_vs_baseline_mw": 1017.5218568208875
+      },
+      {
+        "timestamp": "2018-09-15T08:00:00Z",
+        "base_prediction": 28791.87746855557,
+        "scenario_prediction": 29925.83937905468,
+        "delta": 1133.9619104991107,
+        "actual_load": 28697.0,
+        "baseline_vs_actual_mw": 94.87746855556907,
+        "scenario_vs_actual_mw": 1228.8393790546797,
+        "scenario_vs_baseline_mw": 1133.9619104991107
+      },
+      {
+        "timestamp": "2018-09-15T09:00:00Z",
+        "base_prediction": 29492.437652267497,
+        "scenario_prediction": 30703.024085675555,
+        "delta": 1210.586433408058,
+        "actual_load": 29378.0,
+        "baseline_vs_actual_mw": 114.43765226749747,
+        "scenario_vs_actual_mw": 1325.0240856755554,
+        "scenario_vs_baseline_mw": 1210.586433408058
+      },
+      {
+        "timestamp": "2018-09-15T10:00:00Z",
+        "base_prediction": 30047.400051951165,
+        "scenario_prediction": 31117.866907719053,
+        "delta": 1070.4668557678888,
+        "actual_load": 29663.0,
+        "baseline_vs_actual_mw": 384.40005195116464,
+        "scenario_vs_actual_mw": 1454.8669077190534,
+        "scenario_vs_baseline_mw": 1070.4668557678888
+      },
+      {
+        "timestamp": "2018-09-15T11:00:00Z",
+        "base_prediction": 30290.651557296052,
+        "scenario_prediction": 31446.579724895968,
+        "delta": 1155.9281675999155,
+        "actual_load": 29951.0,
+        "baseline_vs_actual_mw": 339.6515572960525,
+        "scenario_vs_actual_mw": 1495.579724895968,
+        "scenario_vs_baseline_mw": 1155.9281675999155
+      },
+      {
+        "timestamp": "2018-09-15T12:00:00Z",
+        "base_prediction": 29825.99623690816,
+        "scenario_prediction": 30954.928104836796,
+        "delta": 1128.931867928637,
+        "actual_load": 29430.0,
+        "baseline_vs_actual_mw": 395.9962369081586,
+        "scenario_vs_actual_mw": 1524.9281048367957,
+        "scenario_vs_baseline_mw": 1128.931867928637
+      },
+      {
+        "timestamp": "2018-09-15T13:00:00Z",
+        "base_prediction": 28834.99319212758,
+        "scenario_prediction": 29847.93914174117,
+        "delta": 1012.9459496135933,
+        "actual_load": 28204.0,
+        "baseline_vs_actual_mw": 630.9931921275784,
+        "scenario_vs_actual_mw": 1643.9391417411716,
+        "scenario_vs_baseline_mw": 1012.9459496135933
+      },
+      {
+        "timestamp": "2018-09-15T14:00:00Z",
+        "base_prediction": 27927.136780988807,
+        "scenario_prediction": 29151.48997785488,
+        "delta": 1224.3531968660718,
+        "actual_load": 27598.0,
+        "baseline_vs_actual_mw": 329.136780988807,
+        "scenario_vs_actual_mw": 1553.4899778548788,
+        "scenario_vs_baseline_mw": 1224.3531968660718
+      },
+      {
+        "timestamp": "2018-09-15T15:00:00Z",
+        "base_prediction": 27591.229615098924,
+        "scenario_prediction": 28825.088037630572,
+        "delta": 1233.858422531648,
+        "actual_load": 27446.0,
+        "baseline_vs_actual_mw": 145.2296150989241,
+        "scenario_vs_actual_mw": 1379.0880376305722,
+        "scenario_vs_baseline_mw": 1233.858422531648
+      },
+      {
+        "timestamp": "2018-09-15T16:00:00Z",
+        "base_prediction": 27422.759312729067,
+        "scenario_prediction": 28614.067867314894,
+        "delta": 1191.3085545858266,
+        "actual_load": 27201.0,
+        "baseline_vs_actual_mw": 221.75931272906746,
+        "scenario_vs_actual_mw": 1413.067867314894,
+        "scenario_vs_baseline_mw": 1191.3085545858266
+      },
+      {
+        "timestamp": "2018-09-15T17:00:00Z",
+        "base_prediction": 27502.497947480424,
+        "scenario_prediction": 28687.921544141733,
+        "delta": 1185.4235966613087,
+        "actual_load": 27217.0,
+        "baseline_vs_actual_mw": 285.49794748042405,
+        "scenario_vs_actual_mw": 1470.9215441417327,
+        "scenario_vs_baseline_mw": 1185.4235966613087
+      },
+      {
+        "timestamp": "2018-09-15T18:00:00Z",
+        "base_prediction": 28790.246963539306,
+        "scenario_prediction": 29929.35802834612,
+        "delta": 1139.1110648068134,
+        "actual_load": 28443.0,
+        "baseline_vs_actual_mw": 347.2469635393063,
+        "scenario_vs_actual_mw": 1486.3580283461197,
+        "scenario_vs_baseline_mw": 1139.1110648068134
+      },
+      {
+        "timestamp": "2018-09-15T19:00:00Z",
+        "base_prediction": 29589.91294566387,
+        "scenario_prediction": 30673.59712594944,
+        "delta": 1083.6841802855706,
+        "actual_load": 29483.0,
+        "baseline_vs_actual_mw": 106.91294566386932,
+        "scenario_vs_actual_mw": 1190.59712594944,
+        "scenario_vs_baseline_mw": 1083.6841802855706
+      },
+      {
+        "timestamp": "2018-09-15T20:00:00Z",
+        "base_prediction": 27688.564365448256,
+        "scenario_prediction": 29009.27540725619,
+        "delta": 1320.7110418079355,
+        "actual_load": 27755.0,
+        "baseline_vs_actual_mw": -66.43563455174444,
+        "scenario_vs_actual_mw": 1254.275407256191,
+        "scenario_vs_baseline_mw": 1320.7110418079355
+      },
+      {
+        "timestamp": "2018-09-15T21:00:00Z",
+        "base_prediction": 26133.38306188591,
+        "scenario_prediction": 27174.582954029836,
+        "delta": 1041.1998921439263,
+        "actual_load": 26180.0,
+        "baseline_vs_actual_mw": -46.61693811408986,
+        "scenario_vs_actual_mw": 994.5829540298364,
+        "scenario_vs_baseline_mw": 1041.1998921439263
+      },
+      {
+        "timestamp": "2018-09-15T22:00:00Z",
+        "base_prediction": 24512.746882467654,
+        "scenario_prediction": 25754.17005077216,
+        "delta": 1241.4231683045073,
+        "actual_load": 24626.0,
+        "baseline_vs_actual_mw": -113.25311753234564,
+        "scenario_vs_actual_mw": 1128.1700507721616,
+        "scenario_vs_baseline_mw": 1241.4231683045073
+      },
+      {
+        "timestamp": "2018-09-15T23:00:00Z",
+        "base_prediction": 23302.053618621387,
+        "scenario_prediction": 24413.71560503405,
+        "delta": 1111.6619864126624,
+        "actual_load": 23238.0,
+        "baseline_vs_actual_mw": 64.0536186213867,
+        "scenario_vs_actual_mw": 1175.715605034049,
+        "scenario_vs_baseline_mw": 1111.6619864126624
+      },
+      {
+        "timestamp": "2018-09-16T00:00:00Z",
+        "base_prediction": 22267.001785276367,
+        "scenario_prediction": 23415.57478922809,
+        "delta": 1148.573003951722,
+        "actual_load": 22120.0,
+        "baseline_vs_actual_mw": 147.00178527636672,
+        "scenario_vs_actual_mw": 1295.5747892280888,
+        "scenario_vs_baseline_mw": 1148.573003951722
+      }
+    ],
+    "energy_deltas_gwh": {
+      "baseline_vs_actual": -1.3097684512502965,
+      "scenario_vs_actual": 169.3783134161022,
+      "scenario_vs_baseline": 170.68808186735248
+    },
+    "energy_delta_mean_mw": {
+      "baseline_vs_actual": -9.0328858706917,
+      "scenario_vs_actual": 1168.1262994213946,
+      "scenario_vs_baseline": 1177.159185292086
+    },
+    "base_mix_mean": {
+      "generation_solar": 1257.38,
+      "generation_wind_onshore": 4785.9,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.32,
+      "generation_nuclear": 6600.5,
+      "generation_fossil_gas": 6325.36,
+      "generation_hydro_water_reservoir": 2064.16,
+      "generation_biomass": 346.71
+    },
+    "scenario_mix_mean": {
+      "generation_solar": 1320.25,
+      "generation_wind_onshore": 4785.9,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.32,
+      "generation_nuclear": 6600.5,
+      "generation_fossil_gas": 6925.36,
+      "generation_hydro_water_reservoir": 2064.16,
+      "generation_biomass": 346.71
+    }
+  }
+}

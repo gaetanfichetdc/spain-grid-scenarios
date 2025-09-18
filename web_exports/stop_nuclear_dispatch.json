@@ -1,0 +1,2616 @@
+{
+  "dispatch_report": [
+    {
+      "timestamp": "2018-09-10T00:00:00Z",
+      "scenario_prediction": 23160.186452327733,
+      "supply_before": 9281.0,
+      "supply_after": 23160.186452327733,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T01:00:00Z",
+      "scenario_prediction": 23018.08578247267,
+      "supply_before": 9256.0,
+      "supply_after": 23018.08578247267,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T02:00:00Z",
+      "scenario_prediction": 22650.85552583489,
+      "supply_before": 9220.0,
+      "supply_after": 22650.85552583489,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T03:00:00Z",
+      "scenario_prediction": 23076.769624531316,
+      "supply_before": 9467.0,
+      "supply_after": 23076.769624531316,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T04:00:00Z",
+      "scenario_prediction": 25052.93930263383,
+      "supply_before": 12687.0,
+      "supply_after": 25052.93930263383,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T05:00:00Z",
+      "scenario_prediction": 28262.682431210833,
+      "supply_before": 14819.0,
+      "supply_after": 28262.682431210833,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T06:00:00Z",
+      "scenario_prediction": 29857.7027595049,
+      "supply_before": 15825.0,
+      "supply_after": 29857.7027595049,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T07:00:00Z",
+      "scenario_prediction": 30786.845691337192,
+      "supply_before": 16698.0,
+      "supply_after": 30786.845691337192,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T08:00:00Z",
+      "scenario_prediction": 31171.219581062425,
+      "supply_before": 17635.0,
+      "supply_after": 31171.219581062425,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T09:00:00Z",
+      "scenario_prediction": 31423.55363159848,
+      "supply_before": 18156.0,
+      "supply_after": 31423.55363159848,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T10:00:00Z",
+      "scenario_prediction": 31682.97673386776,
+      "supply_before": 18253.0,
+      "supply_after": 31682.97673386776,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T11:00:00Z",
+      "scenario_prediction": 31636.43360996577,
+      "supply_before": 18231.0,
+      "supply_after": 31636.43360996577,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T12:00:00Z",
+      "scenario_prediction": 30792.095083786848,
+      "supply_before": 17229.0,
+      "supply_after": 30792.095083786848,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T13:00:00Z",
+      "scenario_prediction": 30095.687287934117,
+      "supply_before": 17443.0,
+      "supply_after": 30095.687287934117,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T14:00:00Z",
+      "scenario_prediction": 29658.692833024037,
+      "supply_before": 18049.0,
+      "supply_after": 29658.692833024037,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T15:00:00Z",
+      "scenario_prediction": 29662.280176666805,
+      "supply_before": 18366.0,
+      "supply_after": 29662.280176666805,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T16:00:00Z",
+      "scenario_prediction": 29499.96922320604,
+      "supply_before": 18177.0,
+      "supply_after": 29499.96922320604,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T17:00:00Z",
+      "scenario_prediction": 29967.419569589423,
+      "supply_before": 18585.0,
+      "supply_after": 29967.419569589423,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T18:00:00Z",
+      "scenario_prediction": 32207.22581850805,
+      "supply_before": 19740.0,
+      "supply_after": 32207.22581850805,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T19:00:00Z",
+      "scenario_prediction": 31716.13311114341,
+      "supply_before": 19373.0,
+      "supply_after": 31716.13311114341,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T20:00:00Z",
+      "scenario_prediction": 28818.59241450815,
+      "supply_before": 15363.0,
+      "supply_after": 28818.59241450815,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T21:00:00Z",
+      "scenario_prediction": 26350.091608448398,
+      "supply_before": 12472.0,
+      "supply_after": 26350.091608448398,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T22:00:00Z",
+      "scenario_prediction": 26769.406537707095,
+      "supply_before": 15466.0,
+      "supply_after": 26769.406537707095,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-10T23:00:00Z",
+      "scenario_prediction": 25220.054797430443,
+      "supply_before": 15638.0,
+      "supply_after": 25220.054797430443,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T00:00:00Z",
+      "scenario_prediction": 24113.85807670015,
+      "supply_before": 15013.0,
+      "supply_after": 24113.85807670015,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T01:00:00Z",
+      "scenario_prediction": 23616.626128470518,
+      "supply_before": 15257.0,
+      "supply_after": 23616.626128470518,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T02:00:00Z",
+      "scenario_prediction": 23528.39116672021,
+      "supply_before": 16469.0,
+      "supply_after": 23528.39116672021,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T03:00:00Z",
+      "scenario_prediction": 24039.111924012304,
+      "supply_before": 17191.0,
+      "supply_after": 24039.111924012304,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T04:00:00Z",
+      "scenario_prediction": 26265.98783225444,
+      "supply_before": 19375.0,
+      "supply_after": 26265.98783225444,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T05:00:00Z",
+      "scenario_prediction": 29843.022417191594,
+      "supply_before": 21341.0,
+      "supply_after": 29843.022417191594,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T06:00:00Z",
+      "scenario_prediction": 31897.166824739634,
+      "supply_before": 23045.0,
+      "supply_after": 31897.166824739634,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T07:00:00Z",
+      "scenario_prediction": 32874.10737635494,
+      "supply_before": 24426.0,
+      "supply_after": 32874.10737635494,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T08:00:00Z",
+      "scenario_prediction": 33517.46502601486,
+      "supply_before": 24931.0,
+      "supply_after": 33517.46502601486,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T09:00:00Z",
+      "scenario_prediction": 33706.37760181286,
+      "supply_before": 25082.0,
+      "supply_after": 33706.37760181286,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T10:00:00Z",
+      "scenario_prediction": 33402.47108382804,
+      "supply_before": 25117.0,
+      "supply_after": 33402.47108382804,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T11:00:00Z",
+      "scenario_prediction": 33049.47331284767,
+      "supply_before": 24936.0,
+      "supply_after": 33049.47331284767,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T12:00:00Z",
+      "scenario_prediction": 32196.652496487946,
+      "supply_before": 24404.0,
+      "supply_after": 32196.652496487946,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T13:00:00Z",
+      "scenario_prediction": 31490.888481882997,
+      "supply_before": 24004.0,
+      "supply_after": 31490.888481882997,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T14:00:00Z",
+      "scenario_prediction": 31165.055074544405,
+      "supply_before": 23423.0,
+      "supply_after": 31165.055074544405,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T15:00:00Z",
+      "scenario_prediction": 31271.66276418019,
+      "supply_before": 22672.0,
+      "supply_after": 31271.66276418019,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T16:00:00Z",
+      "scenario_prediction": 32999.96971206376,
+      "supply_before": 24223.0,
+      "supply_after": 32896.700000000004,
+      "residual_gap": 103.2697120637531
+    },
+    {
+      "timestamp": "2018-09-11T17:00:00Z",
+      "scenario_prediction": 34217.200164345486,
+      "supply_before": 23499.0,
+      "supply_after": 32821.700000000004,
+      "residual_gap": 1395.5001643454816
+    },
+    {
+      "timestamp": "2018-09-11T18:00:00Z",
+      "scenario_prediction": 34109.448623685916,
+      "supply_before": 21042.0,
+      "supply_after": 32778.700000000004,
+      "residual_gap": 1330.7486236859113
+    },
+    {
+      "timestamp": "2018-09-11T19:00:00Z",
+      "scenario_prediction": 33154.792048993746,
+      "supply_before": 20113.0,
+      "supply_after": 32737.700000000004,
+      "residual_gap": 417.0920489937416
+    },
+    {
+      "timestamp": "2018-09-11T20:00:00Z",
+      "scenario_prediction": 30987.074171783588,
+      "supply_before": 20019.0,
+      "supply_after": 30987.074171783588,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T21:00:00Z",
+      "scenario_prediction": 28522.732167194685,
+      "supply_before": 19503.0,
+      "supply_after": 28522.732167194685,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T22:00:00Z",
+      "scenario_prediction": 25613.65634995138,
+      "supply_before": 14533.0,
+      "supply_after": 25613.65634995138,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-11T23:00:00Z",
+      "scenario_prediction": 23646.974976013076,
+      "supply_before": 13977.0,
+      "supply_after": 23646.974976013076,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T00:00:00Z",
+      "scenario_prediction": 22365.30526715583,
+      "supply_before": 13444.0,
+      "supply_after": 22365.30526715583,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T01:00:00Z",
+      "scenario_prediction": 21488.509994516302,
+      "supply_before": 13363.0,
+      "supply_after": 21488.509994516302,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T02:00:00Z",
+      "scenario_prediction": 21228.39547094251,
+      "supply_before": 13749.0,
+      "supply_after": 21228.39547094251,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T03:00:00Z",
+      "scenario_prediction": 21335.667712097267,
+      "supply_before": 14005.0,
+      "supply_after": 21335.667712097267,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T04:00:00Z",
+      "scenario_prediction": 21757.46743048308,
+      "supply_before": 14176.0,
+      "supply_after": 21757.46743048308,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T05:00:00Z",
+      "scenario_prediction": 22705.47577394129,
+      "supply_before": 14428.0,
+      "supply_after": 22705.47577394129,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T06:00:00Z",
+      "scenario_prediction": 23530.48744091854,
+      "supply_before": 14468.0,
+      "supply_after": 23530.48744091854,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T07:00:00Z",
+      "scenario_prediction": 25414.852443087937,
+      "supply_before": 15177.0,
+      "supply_after": 25414.852443087937,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T08:00:00Z",
+      "scenario_prediction": 27125.501718812866,
+      "supply_before": 15963.0,
+      "supply_after": 27125.501718812866,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T09:00:00Z",
+      "scenario_prediction": 27571.030642206464,
+      "supply_before": 16991.0,
+      "supply_after": 27571.030642206464,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T10:00:00Z",
+      "scenario_prediction": 27226.140586882004,
+      "supply_before": 17154.0,
+      "supply_after": 27226.140586882004,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T11:00:00Z",
+      "scenario_prediction": 27573.67258676894,
+      "supply_before": 17527.0,
+      "supply_after": 27573.67258676894,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T12:00:00Z",
+      "scenario_prediction": 27478.227290096627,
+      "supply_before": 17731.0,
+      "supply_after": 27478.227290096627,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T13:00:00Z",
+      "scenario_prediction": 26433.090845724702,
+      "supply_before": 17399.0,
+      "supply_after": 26433.090845724702,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T14:00:00Z",
+      "scenario_prediction": 25770.311552147094,
+      "supply_before": 16522.0,
+      "supply_after": 25770.311552147094,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T15:00:00Z",
+      "scenario_prediction": 26239.722795338126,
+      "supply_before": 15783.0,
+      "supply_after": 26239.722795338126,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T16:00:00Z",
+      "scenario_prediction": 28692.967735146674,
+      "supply_before": 16054.0,
+      "supply_after": 28692.967735146674,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T17:00:00Z",
+      "scenario_prediction": 29798.388969204083,
+      "supply_before": 17010.0,
+      "supply_after": 29798.388969204083,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T18:00:00Z",
+      "scenario_prediction": 30852.154368428066,
+      "supply_before": 17477.0,
+      "supply_after": 30852.154368428066,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T19:00:00Z",
+      "scenario_prediction": 31089.191214348426,
+      "supply_before": 16990.0,
+      "supply_after": 31089.191214348426,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T20:00:00Z",
+      "scenario_prediction": 29581.54040049653,
+      "supply_before": 16411.0,
+      "supply_after": 29581.54040049653,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T21:00:00Z",
+      "scenario_prediction": 27211.16567872286,
+      "supply_before": 15614.0,
+      "supply_after": 27211.16567872286,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T22:00:00Z",
+      "scenario_prediction": 27046.482231108257,
+      "supply_before": 11705.0,
+      "supply_after": 27046.482231108257,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-12T23:00:00Z",
+      "scenario_prediction": 25683.932099205165,
+      "supply_before": 10706.0,
+      "supply_after": 25683.932099205165,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T00:00:00Z",
+      "scenario_prediction": 24825.028733714862,
+      "supply_before": 9872.0,
+      "supply_after": 24825.028733714862,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T01:00:00Z",
+      "scenario_prediction": 24432.10650551969,
+      "supply_before": 9517.0,
+      "supply_after": 24432.10650551969,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T02:00:00Z",
+      "scenario_prediction": 24342.79283119264,
+      "supply_before": 9614.0,
+      "supply_after": 24342.79283119264,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T03:00:00Z",
+      "scenario_prediction": 24693.347118843656,
+      "supply_before": 9786.0,
+      "supply_after": 24693.347118843656,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T04:00:00Z",
+      "scenario_prediction": 26785.87868311607,
+      "supply_before": 12620.0,
+      "supply_after": 26785.87868311607,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T05:00:00Z",
+      "scenario_prediction": 29639.49345501481,
+      "supply_before": 15989.0,
+      "supply_after": 29639.49345501481,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T06:00:00Z",
+      "scenario_prediction": 31330.280996530986,
+      "supply_before": 17651.0,
+      "supply_after": 31330.280996530986,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T07:00:00Z",
+      "scenario_prediction": 32768.728364110284,
+      "supply_before": 18734.0,
+      "supply_after": 32768.728364110284,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T08:00:00Z",
+      "scenario_prediction": 33719.37342296997,
+      "supply_before": 19890.0,
+      "supply_after": 33719.37342296997,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T09:00:00Z",
+      "scenario_prediction": 34510.4801418036,
+      "supply_before": 20141.0,
+      "supply_after": 34510.4801418036,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T10:00:00Z",
+      "scenario_prediction": 35215.389007842685,
+      "supply_before": 20314.0,
+      "supply_after": 35215.389007842685,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T11:00:00Z",
+      "scenario_prediction": 35765.797492630656,
+      "supply_before": 19804.0,
+      "supply_after": 35765.797492630656,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T12:00:00Z",
+      "scenario_prediction": 35154.41308472114,
+      "supply_before": 19218.0,
+      "supply_after": 35154.41308472114,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T13:00:00Z",
+      "scenario_prediction": 34594.51989076397,
+      "supply_before": 19196.0,
+      "supply_after": 34594.51989076397,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T14:00:00Z",
+      "scenario_prediction": 34466.48074299604,
+      "supply_before": 19133.0,
+      "supply_after": 34466.48074299604,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T15:00:00Z",
+      "scenario_prediction": 34453.91994893048,
+      "supply_before": 19884.0,
+      "supply_after": 34453.91994893048,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T16:00:00Z",
+      "scenario_prediction": 33876.66974269588,
+      "supply_before": 20544.0,
+      "supply_after": 33876.66974269588,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T17:00:00Z",
+      "scenario_prediction": 33262.03789394674,
+      "supply_before": 20006.0,
+      "supply_after": 33262.03789394674,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T18:00:00Z",
+      "scenario_prediction": 33866.8312261789,
+      "supply_before": 18895.0,
+      "supply_after": 33366.700000000004,
+      "residual_gap": 500.13122617889894
+    },
+    {
+      "timestamp": "2018-09-13T19:00:00Z",
+      "scenario_prediction": 34227.71694397365,
+      "supply_before": 18599.0,
+      "supply_after": 33142.700000000004,
+      "residual_gap": 1085.0169439736492
+    },
+    {
+      "timestamp": "2018-09-13T20:00:00Z",
+      "scenario_prediction": 31656.000757560887,
+      "supply_before": 15894.0,
+      "supply_after": 31656.000757560887,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T21:00:00Z",
+      "scenario_prediction": 28873.916563502047,
+      "supply_before": 13866.0,
+      "supply_after": 28873.916563502047,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T22:00:00Z",
+      "scenario_prediction": 27350.322157270322,
+      "supply_before": 12334.0,
+      "supply_after": 27350.322157270322,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-13T23:00:00Z",
+      "scenario_prediction": 25955.0318909094,
+      "supply_before": 11615.0,
+      "supply_after": 25955.0318909094,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T00:00:00Z",
+      "scenario_prediction": 24881.361062551907,
+      "supply_before": 10688.0,
+      "supply_after": 24881.361062551907,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T01:00:00Z",
+      "scenario_prediction": 24480.62344453986,
+      "supply_before": 10319.0,
+      "supply_after": 24480.62344453986,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T02:00:00Z",
+      "scenario_prediction": 24347.829528724258,
+      "supply_before": 10204.0,
+      "supply_after": 24347.829528724258,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T03:00:00Z",
+      "scenario_prediction": 24708.788941823892,
+      "supply_before": 10220.0,
+      "supply_after": 24708.788941823892,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T04:00:00Z",
+      "scenario_prediction": 26684.968448558113,
+      "supply_before": 12596.0,
+      "supply_after": 26684.968448558113,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T05:00:00Z",
+      "scenario_prediction": 29644.74376223469,
+      "supply_before": 15622.0,
+      "supply_after": 29644.74376223469,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T06:00:00Z",
+      "scenario_prediction": 31277.457208019376,
+      "supply_before": 17255.0,
+      "supply_after": 31277.457208019376,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T07:00:00Z",
+      "scenario_prediction": 32716.77439707843,
+      "supply_before": 17367.0,
+      "supply_after": 32716.77439707843,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T08:00:00Z",
+      "scenario_prediction": 33675.82652973232,
+      "supply_before": 17774.0,
+      "supply_after": 33675.82652973232,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T09:00:00Z",
+      "scenario_prediction": 34554.15685501768,
+      "supply_before": 18175.0,
+      "supply_after": 34554.15685501768,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T10:00:00Z",
+      "scenario_prediction": 35236.236935028726,
+      "supply_before": 19142.0,
+      "supply_after": 35236.236935028726,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T11:00:00Z",
+      "scenario_prediction": 35628.95595570946,
+      "supply_before": 19203.0,
+      "supply_after": 35628.95595570946,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T12:00:00Z",
+      "scenario_prediction": 34791.469758986364,
+      "supply_before": 18153.0,
+      "supply_after": 34791.469758986364,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T13:00:00Z",
+      "scenario_prediction": 34130.58611203213,
+      "supply_before": 18050.0,
+      "supply_after": 34130.58611203213,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T14:00:00Z",
+      "scenario_prediction": 33807.37236373404,
+      "supply_before": 17868.0,
+      "supply_after": 33807.37236373404,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T15:00:00Z",
+      "scenario_prediction": 33636.88085707549,
+      "supply_before": 17463.0,
+      "supply_after": 33636.88085707549,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T16:00:00Z",
+      "scenario_prediction": 33172.017355174445,
+      "supply_before": 16687.0,
+      "supply_after": 33172.017355174445,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T17:00:00Z",
+      "scenario_prediction": 32570.43045233498,
+      "supply_before": 16288.0,
+      "supply_after": 32570.43045233498,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T18:00:00Z",
+      "scenario_prediction": 33217.78847739589,
+      "supply_before": 17174.0,
+      "supply_after": 32963.700000000004,
+      "residual_gap": 254.08847739588236
+    },
+    {
+      "timestamp": "2018-09-14T19:00:00Z",
+      "scenario_prediction": 33268.52537567138,
+      "supply_before": 17463.0,
+      "supply_after": 32874.700000000004,
+      "residual_gap": 393.8253756713748
+    },
+    {
+      "timestamp": "2018-09-14T20:00:00Z",
+      "scenario_prediction": 30689.87427105918,
+      "supply_before": 15270.0,
+      "supply_after": 30689.87427105918,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T21:00:00Z",
+      "scenario_prediction": 28284.078660206214,
+      "supply_before": 13805.0,
+      "supply_after": 28284.078660206214,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T22:00:00Z",
+      "scenario_prediction": 27045.27119312208,
+      "supply_before": 13556.0,
+      "supply_after": 27045.27119312208,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-14T23:00:00Z",
+      "scenario_prediction": 25785.704374815738,
+      "supply_before": 12831.0,
+      "supply_after": 25785.704374815738,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T00:00:00Z",
+      "scenario_prediction": 24705.37592095097,
+      "supply_before": 11756.0,
+      "supply_after": 24705.37592095097,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T01:00:00Z",
+      "scenario_prediction": 23998.736621377473,
+      "supply_before": 11217.0,
+      "supply_after": 23998.736621377473,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T02:00:00Z",
+      "scenario_prediction": 23488.906239943244,
+      "supply_before": 10768.0,
+      "supply_after": 23488.906239943244,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T03:00:00Z",
+      "scenario_prediction": 23112.40924921747,
+      "supply_before": 10433.0,
+      "supply_after": 23112.40924921747,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T04:00:00Z",
+      "scenario_prediction": 23569.76684113947,
+      "supply_before": 10409.0,
+      "supply_after": 23569.76684113947,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T05:00:00Z",
+      "scenario_prediction": 24501.959309026883,
+      "supply_before": 10764.0,
+      "supply_after": 24501.959309026883,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T06:00:00Z",
+      "scenario_prediction": 25497.226582507366,
+      "supply_before": 10686.0,
+      "supply_after": 25497.226582507366,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T07:00:00Z",
+      "scenario_prediction": 27517.618984607157,
+      "supply_before": 12137.0,
+      "supply_after": 27517.618984607157,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T08:00:00Z",
+      "scenario_prediction": 29028.77619014807,
+      "supply_before": 13103.0,
+      "supply_after": 29028.77619014807,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T09:00:00Z",
+      "scenario_prediction": 29725.45002090694,
+      "supply_before": 13743.0,
+      "supply_after": 29725.45002090694,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T10:00:00Z",
+      "scenario_prediction": 30308.754981378483,
+      "supply_before": 14207.0,
+      "supply_after": 30308.754981378483,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T11:00:00Z",
+      "scenario_prediction": 30558.46300572012,
+      "supply_before": 14484.0,
+      "supply_after": 30558.46300572012,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T12:00:00Z",
+      "scenario_prediction": 29953.56483314855,
+      "supply_before": 14015.0,
+      "supply_after": 29953.56483314855,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T13:00:00Z",
+      "scenario_prediction": 29107.11039990397,
+      "supply_before": 13242.0,
+      "supply_after": 29107.11039990397,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T14:00:00Z",
+      "scenario_prediction": 28156.920660484375,
+      "supply_before": 12886.0,
+      "supply_after": 28156.920660484375,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T15:00:00Z",
+      "scenario_prediction": 27862.457422834752,
+      "supply_before": 12699.0,
+      "supply_after": 27862.457422834752,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T16:00:00Z",
+      "scenario_prediction": 27624.291132435566,
+      "supply_before": 12272.0,
+      "supply_after": 27624.291132435566,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T17:00:00Z",
+      "scenario_prediction": 27640.31268533058,
+      "supply_before": 12560.0,
+      "supply_after": 27640.31268533058,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T18:00:00Z",
+      "scenario_prediction": 29006.78785436775,
+      "supply_before": 13248.0,
+      "supply_after": 29006.78785436775,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T19:00:00Z",
+      "scenario_prediction": 29741.103260907763,
+      "supply_before": 13582.0,
+      "supply_after": 29741.103260907763,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T20:00:00Z",
+      "scenario_prediction": 28046.7541497234,
+      "supply_before": 12287.0,
+      "supply_after": 28046.7541497234,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T21:00:00Z",
+      "scenario_prediction": 26235.83667085223,
+      "supply_before": 11686.0,
+      "supply_after": 26235.83667085223,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T22:00:00Z",
+      "scenario_prediction": 24841.683618629246,
+      "supply_before": 10808.0,
+      "supply_after": 24841.683618629246,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-15T23:00:00Z",
+      "scenario_prediction": 23555.62654590087,
+      "supply_before": 9841.0,
+      "supply_after": 23555.62654590087,
+      "residual_gap": 0.0
+    },
+    {
+      "timestamp": "2018-09-16T00:00:00Z",
+      "scenario_prediction": 22595.3229143771,
+      "supply_before": 8936.0,
+      "supply_after": 22595.3229143771,
+      "residual_gap": 0.0
+    }
+  ],
+  "dispatch_mix": [
+    {
+      "timestamp": "2018-09-10T00:00:00Z",
+      "generation_solar": 121.0,
+      "generation_wind_onshore": 3621.1864523277327,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 373.0
+    },
+    {
+      "timestamp": "2018-09-10T01:00:00Z",
+      "generation_solar": 120.0,
+      "generation_wind_onshore": 3478.08578247267,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 375.0
+    },
+    {
+      "timestamp": "2018-09-10T02:00:00Z",
+      "generation_solar": 117.0,
+      "generation_wind_onshore": 3113.8555258348897,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 375.0
+    },
+    {
+      "timestamp": "2018-09-10T03:00:00Z",
+      "generation_solar": 106.0,
+      "generation_wind_onshore": 3551.7696245313164,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 374.0
+    },
+    {
+      "timestamp": "2018-09-10T04:00:00Z",
+      "generation_solar": 104.0,
+      "generation_wind_onshore": 5527.939302633829,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 376.0
+    },
+    {
+      "timestamp": "2018-09-10T05:00:00Z",
+      "generation_solar": 102.0,
+      "generation_wind_onshore": 8741.682431210833,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 374.0
+    },
+    {
+      "timestamp": "2018-09-10T06:00:00Z",
+      "generation_solar": 103.0,
+      "generation_wind_onshore": 10337.7027595049,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 372.0
+    },
+    {
+      "timestamp": "2018-09-10T07:00:00Z",
+      "generation_solar": 747.0,
+      "generation_wind_onshore": 10648.845691337192,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 346.0
+    },
+    {
+      "timestamp": "2018-09-10T08:00:00Z",
+      "generation_solar": 2029.0,
+      "generation_wind_onshore": 9756.219581062425,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 341.0
+    },
+    {
+      "timestamp": "2018-09-10T09:00:00Z",
+      "generation_solar": 3482.0,
+      "generation_wind_onshore": 8561.55363159848,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 333.0
+    },
+    {
+      "timestamp": "2018-09-10T10:00:00Z",
+      "generation_solar": 3864.0,
+      "generation_wind_onshore": 8427.97673386776,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 343.0
+    },
+    {
+      "timestamp": "2018-09-10T11:00:00Z",
+      "generation_solar": 3956.0,
+      "generation_wind_onshore": 8270.43360996577,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 363.0
+    },
+    {
+      "timestamp": "2018-09-10T12:00:00Z",
+      "generation_solar": 3929.0,
+      "generation_wind_onshore": 7447.095083786848,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 369.0
+    },
+    {
+      "timestamp": "2018-09-10T13:00:00Z",
+      "generation_solar": 3671.0,
+      "generation_wind_onshore": 7009.687287934117,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 114.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 365.0
+    },
+    {
+      "timestamp": "2018-09-10T14:00:00Z",
+      "generation_solar": 3330.0,
+      "generation_wind_onshore": 6904.692833024037,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 116.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 372.0
+    },
+    {
+      "timestamp": "2018-09-10T15:00:00Z",
+      "generation_solar": 2846.0,
+      "generation_wind_onshore": 7394.280176666805,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 114.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 372.0
+    },
+    {
+      "timestamp": "2018-09-10T16:00:00Z",
+      "generation_solar": 2145.0,
+      "generation_wind_onshore": 7929.969223206041,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 116.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 373.0
+    },
+    {
+      "timestamp": "2018-09-10T17:00:00Z",
+      "generation_solar": 1007.0,
+      "generation_wind_onshore": 9526.419569589423,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 117.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 381.0
+    },
+    {
+      "timestamp": "2018-09-10T18:00:00Z",
+      "generation_solar": 537.0,
+      "generation_wind_onshore": 12239.22581850805,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 117.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-10T19:00:00Z",
+      "generation_solar": 305.0,
+      "generation_wind_onshore": 11970.133111143408,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 117.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 388.0
+    },
+    {
+      "timestamp": "2018-09-10T20:00:00Z",
+      "generation_solar": 175.0,
+      "generation_wind_onshore": 9216.592414508152,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 382.0
+    },
+    {
+      "timestamp": "2018-09-10T21:00:00Z",
+      "generation_solar": 114.0,
+      "generation_wind_onshore": 6810.091608448398,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 381.0
+    },
+    {
+      "timestamp": "2018-09-10T22:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 8639.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 93.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 5991.406537707095,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-10T23:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 8967.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 93.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 4112.054797430443,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-11T00:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 8692.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 94.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3276.8580767001513,
+      "generation_biomass": 339.0
+    },
+    {
+      "timestamp": "2018-09-11T01:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 9366.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 93.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 2113.626128470518,
+      "generation_biomass": 332.0
+    },
+    {
+      "timestamp": "2018-09-11T02:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 10371.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 97.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 1015.3911667202083,
+      "generation_biomass": 333.0
+    },
+    {
+      "timestamp": "2018-09-11T03:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 10674.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 96.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 1224.1119240123044,
+      "generation_biomass": 333.0
+    },
+    {
+      "timestamp": "2018-09-11T04:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 10981.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 95.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3142.987832254439,
+      "generation_biomass": 335.0
+    },
+    {
+      "timestamp": "2018-09-11T05:00:00Z",
+      "generation_solar": 6.0,
+      "generation_wind_onshore": 11103.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 94.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6602.022417191594,
+      "generation_biomass": 332.0
+    },
+    {
+      "timestamp": "2018-09-11T06:00:00Z",
+      "generation_solar": 304.0,
+      "generation_wind_onshore": 12212.166824739634,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-11T07:00:00Z",
+      "generation_solar": 1377.0,
+      "generation_wind_onshore": 12114.107376354943,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 338.0
+    },
+    {
+      "timestamp": "2018-09-11T08:00:00Z",
+      "generation_solar": 2313.0,
+      "generation_wind_onshore": 11825.465026014863,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-11T09:00:00Z",
+      "generation_solar": 3101.0,
+      "generation_wind_onshore": 12118.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 93.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6358.377601812863,
+      "generation_biomass": 330.0
+    },
+    {
+      "timestamp": "2018-09-11T10:00:00Z",
+      "generation_solar": 3334.0,
+      "generation_wind_onshore": 12424.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 95.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 5508.471083828037,
+      "generation_biomass": 335.0
+    },
+    {
+      "timestamp": "2018-09-11T11:00:00Z",
+      "generation_solar": 3238.0,
+      "generation_wind_onshore": 12797.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 97.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 4877.473312847673,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-11T12:00:00Z",
+      "generation_solar": 3091.0,
+      "generation_wind_onshore": 13065.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 97.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3900.6524964879463,
+      "generation_biomass": 337.0
+    },
+    {
+      "timestamp": "2018-09-11T13:00:00Z",
+      "generation_solar": 2622.0,
+      "generation_wind_onshore": 12996.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 96.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3736.8884818829974,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-11T14:00:00Z",
+      "generation_solar": 1884.0,
+      "generation_wind_onshore": 12403.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 98.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 4735.055074544405,
+      "generation_biomass": 339.0
+    },
+    {
+      "timestamp": "2018-09-11T15:00:00Z",
+      "generation_solar": 707.0,
+      "generation_wind_onshore": 11968.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6455.66276418019,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-11T16:00:00Z",
+      "generation_solar": 169.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-11T17:00:00Z",
+      "generation_solar": 94.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 334.0
+    },
+    {
+      "timestamp": "2018-09-11T18:00:00Z",
+      "generation_solar": 49.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-11T19:00:00Z",
+      "generation_solar": 33.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 311.0
+    },
+    {
+      "timestamp": "2018-09-11T20:00:00Z",
+      "generation_solar": 31.0,
+      "generation_wind_onshore": 11808.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 98.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7051.074171783588,
+      "generation_biomass": 293.0
+    },
+    {
+      "timestamp": "2018-09-11T21:00:00Z",
+      "generation_solar": 26.0,
+      "generation_wind_onshore": 11858.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 98.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 4539.732167194685,
+      "generation_biomass": 295.0
+    },
+    {
+      "timestamp": "2018-09-11T22:00:00Z",
+      "generation_solar": 27.0,
+      "generation_wind_onshore": 6303.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 92.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7127.6563499513795,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-11T23:00:00Z",
+      "generation_solar": 27.0,
+      "generation_wind_onshore": 6450.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 90.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 5015.974976013076,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-12T00:00:00Z",
+      "generation_solar": 26.0,
+      "generation_wind_onshore": 6357.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 88.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3832.305267155829,
+      "generation_biomass": 356.0
+    },
+    {
+      "timestamp": "2018-09-12T01:00:00Z",
+      "generation_solar": 25.0,
+      "generation_wind_onshore": 6411.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 88.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 2902.509994516302,
+      "generation_biomass": 356.0
+    },
+    {
+      "timestamp": "2018-09-12T02:00:00Z",
+      "generation_solar": 27.0,
+      "generation_wind_onshore": 6727.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 87.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 2319.395470942509,
+      "generation_biomass": 362.0
+    },
+    {
+      "timestamp": "2018-09-12T03:00:00Z",
+      "generation_solar": 27.0,
+      "generation_wind_onshore": 6988.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 88.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 2168.667712097267,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-12T04:00:00Z",
+      "generation_solar": 27.0,
+      "generation_wind_onshore": 7110.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 89.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 2468.4674304830805,
+      "generation_biomass": 357.0
+    },
+    {
+      "timestamp": "2018-09-12T05:00:00Z",
+      "generation_solar": 26.0,
+      "generation_wind_onshore": 6872.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 86.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 3657.475773941289,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-12T06:00:00Z",
+      "generation_solar": 88.0,
+      "generation_wind_onshore": 6593.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 90.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 4692.4874409185395,
+      "generation_biomass": 361.0
+    },
+    {
+      "timestamp": "2018-09-12T07:00:00Z",
+      "generation_solar": 886.0,
+      "generation_wind_onshore": 6057.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 87.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6315.852443087937,
+      "generation_biomass": 363.0
+    },
+    {
+      "timestamp": "2018-09-12T08:00:00Z",
+      "generation_solar": 2078.0,
+      "generation_wind_onshore": 5637.501718812866,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 365.0
+    },
+    {
+      "timestamp": "2018-09-12T09:00:00Z",
+      "generation_solar": 2948.0,
+      "generation_wind_onshore": 5217.030642206464,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 361.0
+    },
+    {
+      "timestamp": "2018-09-12T10:00:00Z",
+      "generation_solar": 3447.0,
+      "generation_wind_onshore": 5087.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 89.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6539.140586882004,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-12T11:00:00Z",
+      "generation_solar": 3561.0,
+      "generation_wind_onshore": 5405.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 90.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6461.672586768938,
+      "generation_biomass": 350.0
+    },
+    {
+      "timestamp": "2018-09-12T12:00:00Z",
+      "generation_solar": 3476.0,
+      "generation_wind_onshore": 5689.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 89.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 6173.227290096627,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-12T13:00:00Z",
+      "generation_solar": 3188.0,
+      "generation_wind_onshore": 5758.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 86.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 5348.090845724702,
+      "generation_biomass": 347.0
+    },
+    {
+      "timestamp": "2018-09-12T14:00:00Z",
+      "generation_solar": 2327.0,
+      "generation_wind_onshore": 5624.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 85.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 5681.311552147094,
+      "generation_biomass": 347.0
+    },
+    {
+      "timestamp": "2018-09-12T15:00:00Z",
+      "generation_solar": 859.0,
+      "generation_wind_onshore": 5990.722795338126,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-12T16:00:00Z",
+      "generation_solar": 138.0,
+      "generation_wind_onshore": 9164.967735146674,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-12T17:00:00Z",
+      "generation_solar": 67.0,
+      "generation_wind_onshore": 10346.388969204083,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-12T18:00:00Z",
+      "generation_solar": 53.0,
+      "generation_wind_onshore": 11416.154368428066,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 338.0
+    },
+    {
+      "timestamp": "2018-09-12T19:00:00Z",
+      "generation_solar": 42.0,
+      "generation_wind_onshore": 11657.191214348426,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-12T20:00:00Z",
+      "generation_solar": 42.0,
+      "generation_wind_onshore": 10148.540400496531,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 346.0
+    },
+    {
+      "timestamp": "2018-09-12T21:00:00Z",
+      "generation_solar": 43.0,
+      "generation_wind_onshore": 7779.16567872286,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 344.0
+    },
+    {
+      "timestamp": "2018-09-12T22:00:00Z",
+      "generation_solar": 90.0,
+      "generation_wind_onshore": 7533.482231108257,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-12T23:00:00Z",
+      "generation_solar": 35.0,
+      "generation_wind_onshore": 6225.932099205165,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-13T00:00:00Z",
+      "generation_solar": 17.0,
+      "generation_wind_onshore": 5385.028733714862,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-13T01:00:00Z",
+      "generation_solar": 17.0,
+      "generation_wind_onshore": 4994.106505519689,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 376.0
+    },
+    {
+      "timestamp": "2018-09-13T02:00:00Z",
+      "generation_solar": 17.0,
+      "generation_wind_onshore": 4901.792831192641,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 379.0
+    },
+    {
+      "timestamp": "2018-09-13T03:00:00Z",
+      "generation_solar": 17.0,
+      "generation_wind_onshore": 5253.347118843656,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-13T04:00:00Z",
+      "generation_solar": 17.0,
+      "generation_wind_onshore": 7344.878683116069,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 379.0
+    },
+    {
+      "timestamp": "2018-09-13T05:00:00Z",
+      "generation_solar": 16.0,
+      "generation_wind_onshore": 10203.49345501481,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 375.0
+    },
+    {
+      "timestamp": "2018-09-13T06:00:00Z",
+      "generation_solar": 255.0,
+      "generation_wind_onshore": 11647.280996530986,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 381.0
+    },
+    {
+      "timestamp": "2018-09-13T07:00:00Z",
+      "generation_solar": 1257.0,
+      "generation_wind_onshore": 12088.728364110284,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 378.0
+    },
+    {
+      "timestamp": "2018-09-13T08:00:00Z",
+      "generation_solar": 2851.0,
+      "generation_wind_onshore": 11462.37342296997,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 361.0
+    },
+    {
+      "timestamp": "2018-09-13T09:00:00Z",
+      "generation_solar": 3992.0,
+      "generation_wind_onshore": 11118.4801418036,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 355.0
+    },
+    {
+      "timestamp": "2018-09-13T10:00:00Z",
+      "generation_solar": 4500.0,
+      "generation_wind_onshore": 11322.389007842685,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 348.0
+    },
+    {
+      "timestamp": "2018-09-13T11:00:00Z",
+      "generation_solar": 4813.0,
+      "generation_wind_onshore": 11560.797492630656,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 347.0
+    },
+    {
+      "timestamp": "2018-09-13T12:00:00Z",
+      "generation_solar": 4953.0,
+      "generation_wind_onshore": 10813.413084721142,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 343.0
+    },
+    {
+      "timestamp": "2018-09-13T13:00:00Z",
+      "generation_solar": 4821.0,
+      "generation_wind_onshore": 10391.519890763971,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 337.0
+    },
+    {
+      "timestamp": "2018-09-13T14:00:00Z",
+      "generation_solar": 4558.0,
+      "generation_wind_onshore": 10532.480742996042,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 331.0
+    },
+    {
+      "timestamp": "2018-09-13T15:00:00Z",
+      "generation_solar": 3979.0,
+      "generation_wind_onshore": 11099.919948930481,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 328.0
+    },
+    {
+      "timestamp": "2018-09-13T16:00:00Z",
+      "generation_solar": 3105.0,
+      "generation_wind_onshore": 11413.669742695878,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 310.0
+    },
+    {
+      "timestamp": "2018-09-13T17:00:00Z",
+      "generation_solar": 1693.0,
+      "generation_wind_onshore": 12210.037893946741,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 311.0
+    },
+    {
+      "timestamp": "2018-09-13T18:00:00Z",
+      "generation_solar": 658.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 114.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 310.0
+    },
+    {
+      "timestamp": "2018-09-13T19:00:00Z",
+      "generation_solar": 433.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 114.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 311.0
+    },
+    {
+      "timestamp": "2018-09-13T20:00:00Z",
+      "generation_solar": 361.0,
+      "generation_wind_onshore": 11939.000757560887,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 311.0
+    },
+    {
+      "timestamp": "2018-09-13T21:00:00Z",
+      "generation_solar": 334.0,
+      "generation_wind_onshore": 9168.916563502047,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 326.0
+    },
+    {
+      "timestamp": "2018-09-13T22:00:00Z",
+      "generation_solar": 274.0,
+      "generation_wind_onshore": 7686.322157270322,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-13T23:00:00Z",
+      "generation_solar": 227.0,
+      "generation_wind_onshore": 6347.0318909093985,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-14T00:00:00Z",
+      "generation_solar": 137.0,
+      "generation_wind_onshore": 5371.361062551907,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 328.0
+    },
+    {
+      "timestamp": "2018-09-14T01:00:00Z",
+      "generation_solar": 54.0,
+      "generation_wind_onshore": 5055.623444539859,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 326.0
+    },
+    {
+      "timestamp": "2018-09-14T02:00:00Z",
+      "generation_solar": 48.0,
+      "generation_wind_onshore": 4936.829528724258,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 318.0
+    },
+    {
+      "timestamp": "2018-09-14T03:00:00Z",
+      "generation_solar": 37.0,
+      "generation_wind_onshore": 5302.788941823892,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 324.0
+    },
+    {
+      "timestamp": "2018-09-14T04:00:00Z",
+      "generation_solar": 30.0,
+      "generation_wind_onshore": 7286.968448558113,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 323.0
+    },
+    {
+      "timestamp": "2018-09-14T05:00:00Z",
+      "generation_solar": 32.0,
+      "generation_wind_onshore": 10242.743762234692,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 325.0
+    },
+    {
+      "timestamp": "2018-09-14T06:00:00Z",
+      "generation_solar": 267.0,
+      "generation_wind_onshore": 11625.457208019376,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-14T07:00:00Z",
+      "generation_solar": 1106.0,
+      "generation_wind_onshore": 12226.774397078429,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 339.0
+    },
+    {
+      "timestamp": "2018-09-14T08:00:00Z",
+      "generation_solar": 2235.0,
+      "generation_wind_onshore": 12058.826529732323,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 337.0
+    },
+    {
+      "timestamp": "2018-09-14T09:00:00Z",
+      "generation_solar": 3294.0,
+      "generation_wind_onshore": 11876.156855017682,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 339.0
+    },
+    {
+      "timestamp": "2018-09-14T10:00:00Z",
+      "generation_solar": 3689.0,
+      "generation_wind_onshore": 12159.236935028726,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 343.0
+    },
+    {
+      "timestamp": "2018-09-14T11:00:00Z",
+      "generation_solar": 3672.0,
+      "generation_wind_onshore": 12562.955955709462,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 346.0
+    },
+    {
+      "timestamp": "2018-09-14T12:00:00Z",
+      "generation_solar": 3567.0,
+      "generation_wind_onshore": 11828.469758986364,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 114.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 346.0
+    },
+    {
+      "timestamp": "2018-09-14T13:00:00Z",
+      "generation_solar": 3192.0,
+      "generation_wind_onshore": 11547.586112032128,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 113.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 342.0
+    },
+    {
+      "timestamp": "2018-09-14T14:00:00Z",
+      "generation_solar": 2810.0,
+      "generation_wind_onshore": 11610.372363734037,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 111.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-14T15:00:00Z",
+      "generation_solar": 2124.0,
+      "generation_wind_onshore": 12139.880857075492,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 325.0
+    },
+    {
+      "timestamp": "2018-09-14T16:00:00Z",
+      "generation_solar": 1283.0,
+      "generation_wind_onshore": 12507.017355174445,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 110.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 336.0
+    },
+    {
+      "timestamp": "2018-09-14T17:00:00Z",
+      "generation_solar": 528.0,
+      "generation_wind_onshore": 12645.430452334978,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 112.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 349.0
+    },
+    {
+      "timestamp": "2018-09-14T18:00:00Z",
+      "generation_solar": 214.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 113.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 352.0
+    },
+    {
+      "timestamp": "2018-09-14T19:00:00Z",
+      "generation_solar": 120.0,
+      "generation_wind_onshore": 13348.700000000004,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 113.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 357.0
+    },
+    {
+      "timestamp": "2018-09-14T20:00:00Z",
+      "generation_solar": 113.0,
+      "generation_wind_onshore": 11184.87427105918,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 347.0
+    },
+    {
+      "timestamp": "2018-09-14T21:00:00Z",
+      "generation_solar": 90.0,
+      "generation_wind_onshore": 8800.078660206214,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 349.0
+    },
+    {
+      "timestamp": "2018-09-14T22:00:00Z",
+      "generation_solar": 64.0,
+      "generation_wind_onshore": 7591.27119312208,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-14T23:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 6340.7043748157375,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 337.0
+    },
+    {
+      "timestamp": "2018-09-15T00:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 5254.37592095097,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 343.0
+    },
+    {
+      "timestamp": "2018-09-15T01:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 4550.736621377473,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-15T02:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 4114.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 99.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7162.906239943244,
+      "generation_biomass": 344.0
+    },
+    {
+      "timestamp": "2018-09-15T03:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 3821.0,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 98.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7079.409249217471,
+      "generation_biomass": 345.0
+    },
+    {
+      "timestamp": "2018-09-15T04:00:00Z",
+      "generation_solar": 63.0,
+      "generation_wind_onshore": 4110.76684113947,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 351.0
+    },
+    {
+      "timestamp": "2018-09-15T05:00:00Z",
+      "generation_solar": 62.0,
+      "generation_wind_onshore": 5039.959309026883,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 355.0
+    },
+    {
+      "timestamp": "2018-09-15T06:00:00Z",
+      "generation_solar": 188.0,
+      "generation_wind_onshore": 5906.226582507366,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 358.0
+    },
+    {
+      "timestamp": "2018-09-15T07:00:00Z",
+      "generation_solar": 877.0,
+      "generation_wind_onshore": 7241.6189846071575,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 354.0
+    },
+    {
+      "timestamp": "2018-09-15T08:00:00Z",
+      "generation_solar": 1780.0,
+      "generation_wind_onshore": 7854.77619014807,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 349.0
+    },
+    {
+      "timestamp": "2018-09-15T09:00:00Z",
+      "generation_solar": 2774.0,
+      "generation_wind_onshore": 7559.450020906941,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 347.0
+    },
+    {
+      "timestamp": "2018-09-15T10:00:00Z",
+      "generation_solar": 3449.0,
+      "generation_wind_onshore": 7461.754981378483,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 353.0
+    },
+    {
+      "timestamp": "2018-09-15T11:00:00Z",
+      "generation_solar": 3828.0,
+      "generation_wind_onshore": 7337.463005720121,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 348.0
+    },
+    {
+      "timestamp": "2018-09-15T12:00:00Z",
+      "generation_solar": 3847.0,
+      "generation_wind_onshore": 6713.56483314855,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 348.0
+    },
+    {
+      "timestamp": "2018-09-15T13:00:00Z",
+      "generation_solar": 3758.0,
+      "generation_wind_onshore": 5956.11039990397,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 348.0
+    },
+    {
+      "timestamp": "2018-09-15T14:00:00Z",
+      "generation_solar": 3387.0,
+      "generation_wind_onshore": 5381.920660484375,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 343.0
+    },
+    {
+      "timestamp": "2018-09-15T15:00:00Z",
+      "generation_solar": 2793.0,
+      "generation_wind_onshore": 5684.457422834752,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-15T16:00:00Z",
+      "generation_solar": 1992.0,
+      "generation_wind_onshore": 6250.291132435566,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 337.0
+    },
+    {
+      "timestamp": "2018-09-15T17:00:00Z",
+      "generation_solar": 1049.0,
+      "generation_wind_onshore": 7208.31268533058,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 338.0
+    },
+    {
+      "timestamp": "2018-09-15T18:00:00Z",
+      "generation_solar": 494.0,
+      "generation_wind_onshore": 9127.78785436775,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 340.0
+    },
+    {
+      "timestamp": "2018-09-15T19:00:00Z",
+      "generation_solar": 319.0,
+      "generation_wind_onshore": 10048.103260907763,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 329.0
+    },
+    {
+      "timestamp": "2018-09-15T20:00:00Z",
+      "generation_solar": 237.0,
+      "generation_wind_onshore": 8434.754149723401,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 330.0
+    },
+    {
+      "timestamp": "2018-09-15T21:00:00Z",
+      "generation_solar": 105.0,
+      "generation_wind_onshore": 6757.83667085223,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 328.0
+    },
+    {
+      "timestamp": "2018-09-15T22:00:00Z",
+      "generation_solar": 77.0,
+      "generation_wind_onshore": 5387.683618629246,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 332.0
+    },
+    {
+      "timestamp": "2018-09-15T23:00:00Z",
+      "generation_solar": 72.0,
+      "generation_wind_onshore": 4096.626545900868,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 342.0
+    },
+    {
+      "timestamp": "2018-09-16T00:00:00Z",
+      "generation_solar": 72.0,
+      "generation_wind_onshore": 3149.3229143770986,
+      "generation_wind_offshore": 0.0,
+      "generation_other_renewable": 109.0,
+      "generation_nuclear": 0.0,
+      "generation_fossil_gas": 11706.0,
+      "generation_hydro_water_reservoir": 7230.0,
+      "generation_biomass": 329.0
+    }
+  ]
+}
